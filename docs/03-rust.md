@@ -1,9 +1,16 @@
 # 3. Rust ile kullanım
 
+```bash
+cargo add kokten                          # GPU desteğiyle (varsayılan)
+cargo add kokten --no-default-features    # yalnız CPU
+```
+
 ```toml
 [dependencies]
-kokten = { git = "https://github.com/muhamedsahin/Turkish-Tokenizer.git" }
+kokten = "0.1"
 ```
+
+Tam API belgesi: [docs.rs/kokten](https://docs.rs/kokten).
 
 ## Çözümleme
 

@@ -11,6 +11,10 @@
 ![CUDA](https://img.shields.io/badge/CUDA-sm__75%2B-76B900?logo=nvidia)
 ![Lisans](https://img.shields.io/badge/lisans-Apache--2.0-green)
 
+[![PyPI](https://img.shields.io/pypi/v/kokten?logo=pypi&label=PyPI)](https://pypi.org/project/kokten/)
+[![crates.io](https://img.shields.io/crates/v/kokten?logo=rust&label=crates.io)](https://crates.io/crates/kokten)
+[![docs.rs](https://img.shields.io/docsrs/kokten?label=docs.rs)](https://docs.rs/kokten)
+
 </div>
 
 ```text
@@ -42,14 +46,21 @@ Sıradan tokenizer'lar Türkçe sözcükleri harf istatistiğine göre rastgele 
 
 ---
 
-## 🚀 Hızlı başlangıç
+## 📦 Kurulum
+
+| Ne için | Komut |
+|---|---|
+| 🐍 Python kütüphanesi | `pip install kokten` |
+| 🦀 Rust kütüphanesi | `cargo add kokten` |
+| 💻 Komut satırı aracı | `cargo install kokten-cli` |
 
 ```bash
-git clone https://github.com/muhamedsahin/Turkish-Tokenizer.git
-cd Turkish-Tokenizer
-pip install maturin numpy
-cd crates/kokten-py && maturin develop --release && cd ../..
+pip install kokten            # NumPy yardımcıları için: pip install "kokten[numpy]"
 ```
+
+> Windows için hazır wheel vardır (Python 3.9+). Linux ve macOS'ta `pip` paketi kaynaktan derler; bunun için [Rust](https://rustup.rs) kurulu olmalıdır. GPU desteği aynı pakettedir, ek kurulum gerekmez (yalnız NVIDIA sürücüsü).
+
+## 🚀 Hızlı başlangıç
 
 ```python
 import kokten
@@ -86,7 +97,7 @@ if kokten.gpu_available():
 ### Komut satırı
 
 ```bash
-cargo build --release -p kokten-cli
+cargo install kokten-cli      # `kokten` komutunu kurar
 ```
 
 ```text
@@ -101,6 +112,10 @@ gideceğim
 ```
 
 ### Rust
+
+```bash
+cargo add kokten              # GPU desteği olmadan: cargo add kokten --no-default-features
+```
 
 ```rust
 use kokten::{Analyzer, Tokenizer};
@@ -174,6 +189,16 @@ crates/
 docs/            kullanım ve mimari belgeleri
 plan/            araştırma planı ve veri tabloları
 tests_py/        Python sınamaları
+```
+
+## 🛠️ Kaynaktan derleme
+
+```bash
+git clone https://github.com/muhamedsahin/Turkish-Tokenizer.git
+cd Turkish-Tokenizer
+pip install maturin numpy
+cd crates/kokten-py && maturin develop --release && cd ../..   # Python
+cargo build --release -p kokten-cli                            # ./target/release/kokten
 ```
 
 ## 🧪 Sınamalar

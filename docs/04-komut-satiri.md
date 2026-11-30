@@ -1,7 +1,8 @@
 # 4. Komut satırı (`kokten`)
 
 ```bash
-cargo build --release -p kokten-cli      # ./target/release/kokten
+cargo install kokten-cli                 # crates.io'dan kurar; `kokten` komutu PATH'e eklenir
+# kaynaktan: cargo build --release -p kokten-cli   → ./target/release/kokten
 ```
 
 Metin argüman olarak verilmezse standart girdiden okunur. Her komut `--json` ile makinece okunur çıktı verir.

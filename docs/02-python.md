@@ -1,5 +1,9 @@
 # 2. Python ile kullanım
 
+```bash
+pip install kokten
+```
+
 ```python
 import kokten
 ```
