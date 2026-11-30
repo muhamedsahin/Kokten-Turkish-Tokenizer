@@ -6,7 +6,8 @@ members = ["crates/kokten", "crates/kokten-cli", "crates/kokten-py"]
 version = "0.1.0"
 edition = "2021"
 license = "Apache-2.0"
-repository = "https://example.invalid/kokten"
+repository = "https://github.com/muhamedsahin/Turkish-Tokenizer"
+homepage = "https://github.com/muhamedsahin/Turkish-Tokenizer"
 description = "Kökten: Türkçe için kök ve ek farkındalıklı, kayıpsız, GPU destekli tokenizer"
 
 [workspace.dependencies]

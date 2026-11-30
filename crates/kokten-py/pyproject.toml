@@ -19,9 +19,14 @@ classifiers = [
 ]
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/muhamedsahin/Turkish-Tokenizer"
+Repository = "https://github.com/muhamedsahin/Turkish-Tokenizer"
+Documentation = "https://github.com/muhamedsahin/Turkish-Tokenizer/tree/main/docs"
+Issues = "https://github.com/muhamedsahin/Turkish-Tokenizer/issues"
+
 [project.optional-dependencies]
 numpy = ["numpy>=1.21"]
-hf = ["transformers>=4.30"]
 test = ["pytest>=7", "numpy>=1.21"]
 
 [tool.maturin]

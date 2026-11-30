@@ -119,16 +119,16 @@ assert_eq!(tok.decode(&enc.ids), "Evlerimizden geldik.");
 
 | Belge | İçerik |
 |---|---|
-| [Kurulum](docs/01-kurulum.md) | Python, Rust, CLI kurulumu |
-| [Python ile kullanım](docs/02-python.md) | Tüm Python API'si, NumPy, GPU, veri hazırlığı |
-| [Rust ile kullanım](docs/03-rust.md) | Kütüphane API'si |
-| [Komut satırı](docs/04-komut-satiri.md) | Tüm `kokten` komutları |
-| [Dilbilgisi](docs/05-dilbilgisi.md) | Ek adları, şemalar, ses kuralları |
-| [Nasıl çalışır?](docs/06-nasil-calisir.md) | Mimari, arama, puanlama, bağlam |
-| [GPU](docs/07-gpu.md) | CUDA yolu ve eşitlik güvencesi |
-| [Sözlük eğitimi](docs/08-sozluk-egitimi.md) | Kendi derleminizle sözlük |
-| [Token sözleşmesi](docs/09-token-sozlesmesi.md) | Kayıpsızlık kuralları |
-| [Ölçümler ve sınırlamalar](docs/10-olcumler.md) | Doğruluk, hız, bilinen eksikler |
+| [Kurulum](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/docs/01-kurulum.md) | Python, Rust, CLI kurulumu |
+| [Python ile kullanım](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/docs/02-python.md) | Tüm Python API'si, NumPy, GPU, veri hazırlığı |
+| [Rust ile kullanım](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/docs/03-rust.md) | Kütüphane API'si |
+| [Komut satırı](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/docs/04-komut-satiri.md) | Tüm `kokten` komutları |
+| [Dilbilgisi](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/docs/05-dilbilgisi.md) | Ek adları, şemalar, ses kuralları |
+| [Nasıl çalışır?](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/docs/06-nasil-calisir.md) | Mimari, arama, puanlama, bağlam |
+| [GPU](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/docs/07-gpu.md) | CUDA yolu ve eşitlik güvencesi |
+| [Sözlük eğitimi](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/docs/08-sozluk-egitimi.md) | Kendi derleminizle sözlük |
+| [Token sözleşmesi](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/docs/09-token-sozlesmesi.md) | Kayıpsızlık kuralları |
+| [Ölçümler ve sınırlamalar](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/docs/10-olcumler.md) | Doğruluk, hız, bilinen eksikler |
 
 ---
 
@@ -146,7 +146,7 @@ metin ─► ön bölütleme ─► önbellek ─► Türkçe katlama ─► kö
 4. **Bağlam** zamir uyumu, tamlayan–iyelik, cümle sonu yüklem gibi özelliklerle adayları yeniden sıralar.
 5. **Kodlayıcı** her parçayı sabit bayt yüzeyli bir kimliğe çevirir.
 
-Ayrıntı: [docs/06-nasil-calisir.md](docs/06-nasil-calisir.md)
+Ayrıntı: [docs/06-nasil-calisir.md](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/docs/06-nasil-calisir.md)
 
 ---
 
@@ -160,7 +160,7 @@ Ayrıntı: [docs/06-nasil-calisir.md](docs/06-nasil-calisir.md)
 | İç sınır F1 | **0.988** (saf BPE: 0.596) |
 | GPU = CPU (954.627 sözcük) | 0 fark |
 
-> ⚠️ Bu sayılar planın **geliştirme verisinden** gelir, kör sınav değildir. Rakip çözümleyicilerle (Zemberek, TRmorph, Morpheus) karşılaştırma henüz yapılmadı. Ayrıntı ve bilinen sınırlamalar: [docs/10-olcumler.md](docs/10-olcumler.md)
+> ⚠️ Bu sayılar planın **geliştirme verisinden** gelir, kör sınav değildir. Rakip çözümleyicilerle (Zemberek, TRmorph, Morpheus) karşılaştırma henüz yapılmadı. Ayrıntı ve bilinen sınırlamalar: [docs/10-olcumler.md](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/docs/10-olcumler.md)
 
 ---
 
@@ -186,6 +186,6 @@ cargo run --release -p kokten --example boundary_eval
 
 ## 📜 Lisans ve atıf
 
-Kod: **Apache-2.0** ([LICENSE](LICENSE)).
+Kod: **Apache-2.0** ([LICENSE](https://github.com/muhamedsahin/Turkish-Tokenizer/blob/main/LICENSE)).
 
 Söz varlığı: [google-research/turkish-morphology](https://github.com/google-research/turkish-morphology) (Apache-2.0) — Adnan Öztürel, Tolga Kayadelen, Işın Demirşahin (2019), *A Syntactically Expressive Morphological Analyzer for Turkish*, FSMNLP. Ayrıntı: `crates/kokten/data/lexicon/`.
