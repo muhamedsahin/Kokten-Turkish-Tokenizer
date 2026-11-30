@@ -14,6 +14,6 @@ default = ["gpu"]
 gpu = ["kokten/gpu"]
 
 [dependencies]
-kokten = { path = "../kokten", default-features = false }
+kokten = { path = "../kokten", version = "0.1.0", default-features = false }
 serde_json.workspace = true
 rayon.workspace = true
