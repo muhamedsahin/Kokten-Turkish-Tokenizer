@@ -1,0 +1,46 @@
+ÇÖZÜMLEYİCİDEN MODEL TOKENLARINA
+
+Kullanım sözleşmesi
+Araştırmacı “gözlükçülerimizden” için kökü, her ekin işlevini, ara gövdeleri ve yüzey konumlarını alabilmeli. Dil modeli geliştiricisi aynı girdiyi sayısal kimliklere çevirebilmeli ve yalnız bu kimliklerle özgün yazıyı kurabilmeli. İki iş aynı analizden yararlanır. Çözüm etiketi bir anlamı, yüzey tokenı kesin bir bayt dizisini taşır. Örneğin “kitabı” ve “kitapi” yazımlarını aynı kitap + ACC kimlikleriyle kaydetmek dönüşü imkânsız kılar. Seçilen yöntem her yayımlanmış token kimliğine sabit bir yüzey verir. Kanonik kök ve ek kimlikleri yan açıklamada durur. Eğitimde bunlar istenirse ek özellik olarak tüketilebilir.
+
+Kullanıcıya gösterilecek bir kayıt
+Cümle                  Gözlükçülerimizden biri geldi.
+Hedef yazım birimi     Gözlükçülerimizden
+En küçük taban         göz, ad
+Türetilmiş girişler    gözlük, ardından gözlükçü
+Çekim özellikleri      çoğul + birinci çoğul iyelik + ayrılma
+Yüzey parçası          Göz       lük       çü        ler       imiz       den
+Yerel kod noktası      [0,3)     [3,6)     [6,8)     [8,11)    [11,15)    [15,18)
+İşlev                  kök       NESS      AGENT_CI  PL        P1PL       ABL
+Model görünümü         Her parça sözlükteyse altı yüzey tokenı. Sözlük dışı parça kendi sınırları içinde taşınır.
+Çözme sonucu           Gözlükçülerimizden
+Eşlik eden alanlar     Sürüm, kaynak girişleri, analiz yolu, karar güveni, olası alternatifler ve ham bayt aralıkları.
+
+Bileşen 1 — Metni kabul et ve aralıkları koru
+Geçerli UTF-8 metin temel sözleşmedir. İsteğe bağlı ham bayt girişinde geçersiz diziler kayıpsız bayt yoluna gider, dilbilgisel kapsama paydasından ayrılır. Asıl metin ile NFC/arama görünümü arasında çift yönlü aralık haritası tutulur. Hedef aralık ham metindedir. Boş girdi boş dizi verir. Boşluk, sekme, CRLF, düz veya kıvrımlı kesme, emoji ve birleşen işaretler dönüşte aynen kalır. Başlangıç/bitiş gibi kontrol tokenları içerik sözlüğünden ayrı bir ad alanındadır. Girdide kontrol simgesinin yazılı adı geçerse o metin harf harf taşınabilmelidir.
+
+Bileşen 2 — Yazım birimleri ve özel alanlar
+Önce URL, e-posta, kullanıcı adı, sayı, saat, sayı+ek ve noktalı kısaltmalar için olası ham aralıkları belirle. Ardından kelime, boşluk ve noktalamayı koruyarak ayır. “3. madde”, “3,14”, “sürüm 3.14.2” aynı nokta kuralına gidemez. Bir korunan aralığa ek gelirse adresin ortası ile dıştaki kesme+ek aynı statüde değildir. Bilinmeyen bir sosyal medya etiketi içten çözülse bile # işareti kalır. Yüzey aralıklarının birleşimi tüm girdiyi bir defa örtmeli, öbek ve açıklama aralıkları iç içe geçebilmelidir.
+
+Bileşen 3 — Sözlük adayları ve üretim
+Kök aramasında önce tam giriş ve olası gövde değişkeleri bulunur. “Burnum” için burn yüzeyi burun adayını açar. “Yüz” gibi biçimlerde türler ayrı girişlerdir. Her aday kendi türüne göre ek ağacına girer. Kaynak tag içindeki fiil alt sınıfları (geniş zaman/ettirgen/edilgen seçimleri) sade bir VERB etiketine erken indirgenmez. Fonolojik izin ile biçimbilgisel izin ayrı gerekçeler üretir. Bir aday ancak yazdığı yüzey girdiyle eşleştiğinde tam adaydır. Yalnız kökü tanınan, kalanı açıklanamayan sözcük “tam çözüm” diye işaretlenmez.
+
+Bileşen 4 — Ek dizileri ve adayların temsili
+Geçişte başlangıç durumu, işlev kimliği, hangi yüzeyleri tüketebildiği, hedef durum ve kısıt vardır. Türetim yeni tür/grup açar. Ardışık iyelik, durum tekrarı ve anlamsız kişi dizileri aynı grup içinde sınırlandırılır. -ki, ek-fiil ve fiilimsi dönüşü gibi meşru yeni gruplar bu engellerle kapanmamalı. Ortak ön parçaları paylaşan adaylar bir çözüm grafiğinde saklanır. Sıfır yüzeyli geçiş yeni bir gramer durumuna ilerlemelidir. Hiç karakter tüketmeyen döngü bulunması tasarım hatasıdır. Başarısızlık kaydı “sözlük yok”, “geçiş yok”, “uyum uymadı”, “kaynak bütçesi doldu” ayrımını taşır.
+
+Bileşen 5 — Bağlam seçimi
+Önce adayları üret, sonra sırala. Sözlük güvenirliği ve biçim tanığı, sözcük türü, çevredeki durum ve iyelik ilişkisi, tümcenin yüklemi ile öznesi özellik olabilir. “Sen geldiğinde” için diğ · in · de, “Ece geldiğinde” için diğ · i · nde. Kökü sabitlemek bile sınır belirsizliğini bitirmez. İlk sıra yanlışsa ama doğru yol listede bulunuyorsa sorun sıralamadadır. Bütün olası çözümler geçerliyse eşdeğer küme saklanır. Güven geliştirme bölümünde kalibre edilir. Düşük güven “bilinmiyor” veya birden çok aday olarak dışarı verilebilir. Bir seçimin gerçekleşmesi diğer adayları sözlükten silmez.
+
+İki bağlam profili
+Belgeleme/arama profilinde tüm cümle görülebilir. Üretici dil modeli profilinde karar sağdaki gelecek cümle veya sözcüğe dayanmaz. Sözcük sonuna kadar tamponlama gerekiyorsa bu gecikme açık tanımlanır. Sabit bağlamla kararlı bir sıralama, eşitlikte sabit kimlik sırası seçilir. Eğitim ve metin üretiminde aynı profil kullanılır. Parça parça gelen girdide açık sözcük ve birleşen karakter kümesi kesinleşmeden değişmez çıktı verilmez. Her parça sınırında akış sonucu ile tek seferde işleme karşılaştırılır. Sağ bağlamlı akademik çözümleyicinin puanı, çevrim içi üretici profilin puanından ayrı yayımlanır.
+
+Bileşen 6 — Sözlük dışı biçimler
+Yeni kişi adı, alan terimi ve yazım yanlışı aynı durum değildir. Önce korunacak alan ve okunuş biliniyor mu bakılır. Bilinmeyen bir tabana ek varsaymak için sonlu-durum uygunluğu, yeniden yazıldığında özgün yüzey, taban uzunluğu ve bağlam delili istenir. “Lunatek’ten” gibi yeni bir marka için Lunatek aday gövde, kesme ve ten görülebilir. “Makarnadan” gibi bir sözcükte bilinen bütün taban makarna daha güçlü dayanak sağlar. Yalnız son harfleri ek listesine uyuyor diye kesin analiz verilmez. Düşük güvenli parça ham altbirimlere, en son 256 bayt kimliğine iner. Bu yol her durumda metni taşır, dilbilgisel çözümü olmayan bir girdinin kapsama oranını yapay biçimde yükseltmez.
+
+Bileşen 7 — Hangi kimlikler öğrenilecek?
+Kesinleşen sözcük içi kök-ek ve ek-ek sınırları korunur. Bir yüzey parçası sözlüğe sığmıyorsa o parçanın içinde altbirim öğrenilebilir. Aynı yüzeye sahip iki işlev, örneğin defter+in içindeki iyelik ve tamlayan, temel modelde aynı yüzey kimliğini paylaşabilir. Analiz katmanında kimlikleri ayrıdır. Birleşik -mAdAn gibi önceden belgelenmiş işlev kararı dışında sık geçen iki komşu eki birleştirmek çekirdek profilin ihlalidir. Bayt geri dönüşü, boşluklar, noktalama ve kontrol kimlikleri toplam sözlük bütçesine dahildir. Her sürümün kimlik → bayt, işlev → açıklama, kök → kaynak giriş listeleri dondurulur. Bir kimlik başka bayta tahsis edilmez.
+
+Kullanımı ayıran başarısızlık örneği
+“Yazar geldi” cümlesinde yaz + ar çıktısı kaynak metni kusursuz geri verebilir, fakat özne olan meslek adını yanlış çözer. Tersine kitap + ACC anlamsal çözümünün doğru bulunması özgün “Kitabı” yazımını tek başına geri getirmez. Bu nedenle yüzey dönüşü, sınır ve bağlam doğruluğu üç ayrı geçme koşuludur.
+
+Kaynak ve sınırlar. K04–K08 mimarinin dayanaklarıdır. Bağlam sıralayıcısının türü, sayısal kimlikler, donanım ve öğrenilmiş ağırlıklar deney aşamasında seçilecektir.

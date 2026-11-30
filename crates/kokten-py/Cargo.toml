@@ -1,0 +1,21 @@
+[package]
+name = "kokten-py"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Kökten Türkçe tokenizer — Python bağlaması"
+publish = false
+
+[lib]
+name = "_kokten"
+crate-type = ["cdylib"]
+
+[features]
+default = ["gpu"]
+gpu = ["kokten/gpu"]
+
+[dependencies]
+kokten = { path = "../kokten", default-features = false }
+pyo3 = { version = "0.30", features = ["abi3-py39"] }
+rayon.workspace = true
+serde_json.workspace = true

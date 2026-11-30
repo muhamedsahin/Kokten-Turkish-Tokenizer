@@ -1,0 +1,10 @@
+/target/
+/.venv/
+__pycache__/
+*.pyc
+*.whl
+*.pyd
+*.so
+*.bin
+.pytest_cache/
+crates/kokten-py/python/kokten/_kokten*.pyd

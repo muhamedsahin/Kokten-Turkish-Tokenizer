@@ -1,0 +1,57 @@
+TÜRKÇE BİÇİMBİLİMİ İÇİN KAYNAKLAR
+İnceleme ve veri alım tarihi 30 Kasım 2026. Aşağıdaki K numaraları diğer dosyalardaki kararların izini sürmek içindir.
+
+K01  Başlangıç için en ayrıntılı açık Türkçe okuma
+Karadeniz Teknik Üniversitesi Türk Dili Bölümünün “Güz Dönemi Ders İçerikleri” sayfasında önce “Kökler”, sonra “Yapım Ekleri” ve “Çekim Ekleri” bölümlerine bak. Addan ad, addan fiil, fiilden ad ve fiilden fiil yapan aileleri karşılaştır. Her aile için tabanın ve sonucun türünü, bugünkü üretkenliği ve en az bir karşı örneği kaydet. Ders notlarında tarihsel veya artık dar bir sözcük grubunda görülen çözümlemeler de bulunur. Böyle bir çözümden yeni kelimelere uygulanacak bir kural çıkarmak için çağdaş kullanım tanığı gerekir. Projedeki ek tabloları bu okuma düzenine göre hazırlanmış özgün örnekler içerir.
+https://www.ktu.edu.tr/turkdili/guzdonemidersicerikleri
+
+K02  Yazılış için birincil başvuru
+TDK Yazım Kılavuzu. Kök üzerindeki değişim için “Ünlü Daralması” ve “Ünsüzlerin Nitelikleri”, yazım sınırları için “Bazı Kelime ve Eklerin Yazılışı”, “Kesme İşareti”, “Kısaltmalar” ve “Sayıların Yazılışı” okunmalı. “-de mi”, “-di mi” ve “miydi” aynı yüzey kurallarıyla çözülmez. TDK’nin görevi ölçünlü yazılışı belirlemektir. Kullanıcının ölçün dışı yazdığı metin de eksiksiz saklanır. Bu pakete TDK sözlüğü veya ders notlarının tam metni aktarılmadı.
+https://yazim.tdk.gov.tr/content
+https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html
+https://yazim.tdk.gov.tr/content/11-kisaltmalar.html
+https://tdk.gov.tr/icerik/yazim-kurallari/unlu-daralmasi/
+https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/
+https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/
+https://tdk.gov.tr/icerik/yazim-kurallari/duzeltme-isareti/
+
+K03  Sistemli ileri gramer
+Aslı Göksel ve Celia Kerslake, Turkish: A Comprehensive Grammar, ikinci baskı. Yayıncının içindekilerinde 2–3 eklenmeye bağlı ses olayları ve uyum, 6–11 eklenme, yapım, çekim, ikileme, isim birleşikleri ve klitikler, 21 zaman/görünüş/kip, 24–26 ad, ilgi ve zarf yan cümleleri bulunur. Bunlar özellikle “geldiğinde” gibi bir sözcüğün sözdizimiyle birlikte incelenmesi için okuma rotasıdır. Burada erişilen kısım yayıncının tanıtımı ve içindekileridir.
+https://www.routledge.com/Turkish-A-Comprehensive-Grammar/Goksel-Kerslake/p/book/9781138350519
+
+K04  Paketle teslim edilen söz varlığı
+Adnan Öztürel, Tolga Kayadelen ve Işın Demirşahin (2019), A Syntactically Expressive Morphological Analyzer for Turkish. Projenin sözlük bölümü taban yazımı, ayrıntılı tür, ses değişimleri, ek dilbilgisel özellikler ve birleşik işareti taşır. 63 kaynak tablosundaki 47.202 kayıt veri/sozvarligi.txt dosyasında. Kaynağın “root” alanının kapsamı onun çözümleme kararlarına bağlıdır. Özel ad, kalıp ve noktalama da içerir. Türkçeye ilişkin bağımsız kök veya kullanım sıklığı sayımı olarak kullanılamaz. Beş kaynak sütunu korunmuştur. Her kaydın hangi dosyanın kaçıncı satırından geldiği eklenmiştir. Sabit sürüm, dosya özetleri ve Apache 2.0 lisansı kaynak klasöründe belgelenmiştir.
+https://aclanthology.org/W19-3110/
+https://github.com/google-research/turkish-morphology/tree/83d4b967dc09ff947d15a4b20a81dd328c2c4f81/src/analyzer/lexicon/base
+https://github.com/google-research/turkish-morphology/blob/83d4b967dc09ff947d15a4b20a81dd328c2c4f81/src/analyzer/lexicon/README.md
+https://github.com/google-research/turkish-morphology/blob/83d4b967dc09ff947d15a4b20a81dd328c2c4f81/LICENSE
+
+K05  İki düzeyli çözümleme
+Kemal Oflazer (1994), Two-level Description of Turkish Morphology. Sözcüklerin alabileceği ek dizilerini sonlu durumlarla, sözlüksel ve yüzey biçimleri arasındaki dönüşümü ayrı ses kurallarıyla tanımlar. Projeye alınan karar, “bu ek burada gelebilir mi?” ve “gelince nasıl yazılır?” sorularının bağımsız denetlenebilmesidir. Makalenin dönemindeki sözlük büyüklüğü bu projenin kapsam hedefini belirlemez.
+https://doi.org/10.1093/llc/9.2.137
+
+K06  İki bağımsız çözümleyici ile uyuşmazlık incelemesi
+Çağrı Çöltekin’in TRmorph deposu ve kılavuzu. Belirsiz yüzeyler için birden çok analiz alınabilir. Zemberek-NLP belgeleri sözlük, biçimbilim ve cümle düzeyindeki çözümlemeyi birlikte açıklar. İleride aynı örneklerde hangi alt çözümün farklılaştığını karşılaştır. Bir aracın kendi sözlüğünden türetilen örnekler o araç için bağımsız sınav sayılamaz. Bu paket iki aracın sözlüğünü birleştirmiyor.
+https://github.com/coltekin/TRmorph
+https://coltekin.net/cagri/trmorph/trmorph-manual.pdf
+https://github.com/ahmetaa/zemberek-nlp/tree/master/morphology
+
+K07  Gerçek cümlede karşılaştırma ve etiket eşleme
+Universal Dependencies Türkçe kılavuzu ve BOUN ağaçbankası. LEMMA, UPOS, FEATS ve bazı türetim açıklamaları bağlam denetimi sağlar. Her ekin yazıdaki aralığı bu sütunlardan çıkarılamaz. BOUN'un yayımlanan lisansı CC BY-SA 4.0. Kullanılacak sürümün lisansı, atfı ve bölüm ayrımları veri kartında sabitlenmeli. Pakette BOUN cümlesi dağıtılmadı. Örneğin soru parçacığı için UD'nin AUX seçimi ile bu projedeki Q işlevi bir eşleme kaydıdır.
+https://universaldependencies.org/tr/
+https://github.com/UniversalDependencies/UD_Turkish-BOUN
+https://arxiv.org/abs/2207.11782
+
+K08  Unicode ham metin sözleşmesi
+Unicode UAX #15 normalizasyonu, UAX #29 grafem ve metin sınırlarını açıklar. Bir kullanıcıya tek harf görünen dizi birden çok kod noktasından oluşabilir. Türkçe biçimbirim sınırları bu standartlardaki sözcük sınırlarına ek bir açıklama katmanıdır.
+https://www.unicode.org/reports/tr15/
+https://www.unicode.org/reports/tr29/
+
+K09  Çağdaş rakipler ve hangi deneyin gerektiği
+“A Morphology-Aware Evaluation of Turkish Syntax in Large Language Models” morfolojik hizalamayla sözdizimi başarısının bağlantısını inceler. “Optimal Turkish Subword Strategies at Scale” veri ve sözlük büyüklüğünü, içsel ve görev temelli ölçümlerle birlikte ele alır. Morpheus, Türkçede geri çevrilebilir sinirsel bölümleme için doğrudan karşılaştırma adayıdır. Özellikle son iki çalışmanın ön baskı sonuçları kendi deney koşullarına aittir. Yerel sınav sonuçları elde edilene dek bu projeye sayısal performans atfedilemez.
+https://aclanthology.org/2026.sigturk-1.9/
+https://arxiv.org/abs/2602.06942
+https://arxiv.org/abs/2606.18717
+
+Kaynaklar çatıştığında
+Yazım sorusunda K02, çağdaş yapı ve kullanımda K01/K03 ile bağlam tanığı, kaynak tablonun işaretini okurken K04 esas alınır. Analiz araçları ve UD farklı amaçlarla farklı sınırlar seçebilir. Uyuşmazlık kaydında yüzey, iki okuma, dayanak ve projenin sürümlü tercihi birlikte tutulur. Erişilebilir bir sayfayı bulmak ve içindeki veriyi yeniden dağıtmak ayrı işlemlerdir. Buradaki dış veri aktarımı K04 ile sınırlıdır.

@@ -1,0 +1,51 @@
+BAŞARI İDDİASINI SINAYACAK DENEY
+
+Ölçülecek üç ürün özelliği
+1. Türkçe için doğru kök, doğru ek işlevi ve doğru yazı sınırı.
+2. Ham metni kayıpsız taşıyan ve tanımadığı ifadeyi de işleyebilen token dizisi.
+3. Aynı kaynak bütçesinde gerçek bir dil modeline veya kullanıma sağlanan fayda.
+Bir sonuç cümlesi model/sistem sürümünü, veri kesitini, bağlam profilini, metrik ve belirsizliğini birlikte verir. “Dünyanın en gelişmişi” iddiası ancak karşılaştırılan sistemler, görevler ve koşullar açıkken sınanabilir.
+
+Deney kümeleri
+A. İzinli doğal metinde belge bazlı kör örneklem. Genel raporun paydası budur. Ek içermeyen kısa sözcükler de bulunur.
+B. Zor karşıt çiftler. Aynı yazımlı eşsesliler ve aynı kökten farklı zaman, kişi, iyelik ve durumlar. Her iki üyeyi de doğru çözen çift oranını ver.
+C. Aile dışı ve alan dışı. Az görülen türetim, yeni ad, yeni teknik alan, sözlükten saklanan aile ve görülen kökün görülmemiş çekimi ayrı alt gruplardır.
+D. Yazı ve dayanıklılık. Özgün boşluklar, tırnaklar, Unicode ayrışması, emoji, çok uzun sözcük, karışık alfabe, yalnız noktalama ve boş girdi. Özel alanı yanlış çözümlemek ile metni geri getirememek farklı hatalardır.
+E. Sentetik paradigma türetimi. Düzenli ek üretimi ile kaçak ek yollarının testi. Doğal metin sonucuna katılmadan ayrı sunulur.
+
+Ölçülerin kesin tarifi
+• İç sınır P/R/F1. Sözcüğün başı ve sonu dışarıda. Öngörülen ve kabul edilen iç kod noktası sınır kümeleri karşılaştırılır. TP doğru iç sınır, FP fazla kesim, FN kaçırılmış sınırdır. P = TP/(TP+FP), R = TP/(TP+FN), F1 = 2TP/(2TP+FP+FN). Mikro tüm sayımları toplar. Tür makrosu her farklı yazımı, aile makrosu her ek ailesini eşit ağırlıkla ele alır. İki tarafın da sınırı yoksa sözcük tam eşleşmeye girer, mikro toplama 0/0 eklenmez. Tamamen boş bir dilim için F1 tanımsız diye işaretlenir.
+• Örnek hesap. “Evlerimizden” için ev · ler · imiz · den iç sınırları 2,5,9. Bir yöntem ev · lerimiz · den verirse TP=2, FP=0, FN=1, P=1, R=2/3, F1=0,80 olur. Bunu yüzde yüz kök başarısı sanmak hatalıdır, aynı örnekte “ler” çoğul ve “imiz” iyelik bilgisi birleşmiştir.
+• Başlangıç tabanı+tür doğruluğu. Doğru kanonik taban ve tür birlikte gerekir. Son sözlükbirim doğruluğunu ayrıca ver. “Gözlükçülük” için ilk ve son ayrımı burada gözlenir. Hangi kaynak etiketlerinin eşdeğer olduğu test açılmadan dondurulur.
+• Sıralı tam çözüm. Kök, türetim sınırları, sıralı ekler ve gerekli yüzey aralıkları birlikte doğru. Kümeli altın cevabı olan örnekte tahmin tek bir kabul edilen TAM analizle eşleşmeli. İki farklı okumadan sınırları tek kümede birleştirip sahte doğru üretme. Sınır puanı için aynı adayla karşılaştır ve çok-okumalı dilimin büyüklüğünü yayımla.
+• Etiketli ek F1. Doğru aralık ve doğru işlev birlikte eşleşir. ACC–P3SG, P2SG–GEN, geçmiş–adlaştırma, fiilimsi–zaman karışıklık matrisi üretilir. Ø birimlere yüzey aralık puanı verilmez. Gerekiyorsa ayrı örtük özellik doğruluğu verilir.
+• Kapsama ve seçici doğruluk. Geçerli tam analiz sunulan yazım birimleri / tüm uygun yazım birimleri. Token sıklıklı ve farklı yazım tipleri için ayrı. Bilinmeyen, yalnız kısmen çözülen, ham bayta düşen ve süre sınırına takılan hedefler kendi sayaçlarına sahip. En güvenli %50, %80 ve %95'te doğrulukla tüm kapsamada doğruluk raporlanır.
+• Aday üretimi. Altın analizi adaylar arasında bulunan hedef oranı ve ilk 1/ilk 3 isabeti, aday adedi ortancası ve p95. Bu oranlar arasındaki fark sözlük/geçiş geliştirme ile sıralama geliştirme bütçesini yönlendirir. Aday listesi kesildiyse kaydet.
+• Kimlikten geri dönüş. Yalnız model kimlikleri ve aynı sözlük sürümüyle özgün UTF-8 baytlarının eşitliği. Boşluk, büyük harf veya kesme işareti bilgisini dışarıdan vermek yasak. Bire bir eşitlik ve hata sayısı raporlanır. Hatalı bir bayt bile kayıpsızlık koşulunu düşürür.
+• Model dizisi maliyeti. Toplam yüzey tokenı/ortografik sözcük, dizi uzunluğunun 50., 95. ve 99. yüzdelikleri, token/1.000 ham bayt, görünür kök ve ekin kaç kez tek token olduğu. Kelime sayacı, noktalama ve özel alan paydası bütün yöntemler için sabit. Türkçeye özgü harflerde bayt geri dönüş oranını ayrıca ver.
+• İşletim maliyeti. Tek iş parçacığı CPU ve hedef donanımda soğuk başlangıç, ısınmış girdide MB/s, tek cümle p50/p95 gecikmesi, tepe bellek ve paket boyutu. Toplu belge ve akış modları ayrı ölçülür. Sürüm, donanım, paralellik, tekrar sayısı ve girdi boyu olmadan hız ilan edilmez.
+• Dil modeli verimi. Aynı ham metindeki belirlenmiş kodlamanın negatif log olasılık toplamını ln(2) ve ham bayt sayısına bölerek bayt başına bit ver. Farklı token sözlüklerinde token başına perplexity doğrudan karşılaştırılmaz. Çoklu olası kodlaması olan yöntemde bunun seçilen kodlamanın maliyeti olduğu yazılır. Sağ bağlama bakan analiz bu deneyin üretici profiline girmez.
+
+Kıyaslama düzeni
+Referans 1 olarak ham bayt ve karakter kodlamaları, sınır ve uzunluk ölçüleri için karşılaştırma sağlar.
+Referans 2 Türkçe veride yeniden eğitilmiş bayt tabanlı BPE ve Unigram. Aynı belgeler, normalizasyon ve toplam sözlük büyüklüğü. Eğitim verisi bilinmeyen hazır bir model ayrıca “dış sistem” olarak verilir.
+Referans 3 Zemberek ve TRmorph. Sağladıkları çözüm, aday kümesi ve etiketler ortak şemaya eşlenir. Kelime çözümleyicisi model tokenına çevrilemiyorsa yalnız birbiriyle karşılaştırılabilir ölçüler kullanılır. Elle eklenen dönüştürücünün etkisi ayrıca işaretlenir.
+Referans 4 Türkçe biçimbilim odaklı sinirsel veya hibrit tokenizer, örneğin K09'daki Morpheus. Erişilebilen sürüm ve çıktı temsili doğrulanır. Bağımsız tekrarlanamayan sonuç, yayımdaki koşullarıyla kaynak notu olarak kalır.
+İlk aday yalnız sözlük ve ek geçişlerini kullanır. Sonraki üç karşılaştırmada sırasıyla istisna sözlüğü, bağlam ve bilinmeyen taban yolu eklenir. Aynı eğitim metni, sözlük bütçesi (örneğin 16k/32k/64k) ve geri dönüş şartı uygulanır. Sözlük kimliği az olup büyük haricî kök tablosu taşıyan sistemin haricî disk/bellek maliyeti de verilir.
+
+Dil modeli ve görev deneyi
+Aynı ham eğitim belgeleri ve belge sırası, eşlenmiş model parametre bütçesi, aynı eğitim amacı ve en az üç başlangıç tohumu. Token sözlüğündeki büyüme girdi/çıktı gömme parametrelerini değiştirir, toplam ve gömme dışı parametreleri birlikte raporla. Bir koşuda eşit ham bayt, ikinci koşuda eşit hesap bütçesi uygula. Aynı token sayısı iki sisteme farklı metin miktarı gösterir. Kök ailesi arama, kişi/iyelik/hâl çözümleme, biçimbilimsel minimal çiftte doğru cümlenin tercih edilmesi ve varlık adlarının ham sınırları ayrı son görevlerdir. Varsa açık alan ve diyalogta etkileri ayrı göster. Çıktı kalitesi ile tokenizasyon hızını tek sayıya dönüştürme.
+
+Neyin işe yaradığını ayırma
+İstisna sınıfları çıkarıldığında “rengi, kalbi, burnu” diliminde düşüş beklenir. Bağlam kapatıldığında “geldiğinde, yazar, defterin” çiftleri etkilenmeli. Yeni kök yolu kapanınca sözlük dışı karşılaştırması düşmeli. Sert biçimbirim sınırları gevşetildiğinde token sayısı azalabilir, ek atomikliği ve doğru aralık kaybını ölç. Beklenen değişim görülmezse deney setinde ilgili olgunun yeterince temsil edilip edilmediğini denetle. Mevcut veriye bakarak sonradan seçilmiş birincil metrik başarı ilanına temel olamaz.
+
+Ön kayıt için önerilen eşikler
+Bunlar tasarım hedefidir, ölçülmüş değer değildir. İlk pilot sonrası değişiklik gerekçesi kör test açılmadan kaydedilir.
+• Sözlük dışı karakterler dahil tüm geçerli girdilerde %100 bayt eşitliği ve aralık bütünlüğü.
+• Doğal kör testte iç sınır mikro-F1 en az 0,95, kök+tür en az %95, sıralı tam analiz en az %90. En az 100 örnekli alanlarda sonuçlar ayrıca yayımlanır.
+• Aday üretiminde kabul edilen cevabın bulunma oranı en az %98. Daha düşükse sıralayıcıyı büyütmeden önce sözlük/gramer açığını gider.
+• Güçlü ve tekrarlanabilir biçimbilim referansına karşı önceden seçilen birincil ölçüde aynı belgeler üzerinden eşleştirilmiş %95 güven aralığı raporlanır. Fark sıfırı içeriyorsa üstünlük ifadesi kullanılmaz. Temel biçimbilim başarısı sağlanırken ana dil modeli ölçüsünde kabul edilecek gerileme ve p95 hız bütçesi pilotta kullanıcı profiline göre sabitlenir.
+• Belge düzeyinde yeniden örnekleme, minimal çiftte çift bazlı yeniden örnekleme kullanılır. Ham örnek sayıları, güven aralıkları ve düşük destekli ekler sonuçla birlikte verilir.
+
+Sonuç kartı alanları
+Sürüm / sözlük özeti / değerlendirme politikası / eğitim metni kesimi / kör test özeti / bağlam profili / alan / örnek sayısı / birincil ölçü / güven aralığı / en iyi referans / fark / maliyet / başlıca üç hata ailesi. Her sonuç için ham tahminler ve çoğaltma bilgisi erişim koşulları elverdiği ölçüde saklanır. Bu pakette bir tokenizer çalıştırılmadı. Yerel doğrulama veri dosyalarının biçimi ve tutarlılığıyla ilgilidir.

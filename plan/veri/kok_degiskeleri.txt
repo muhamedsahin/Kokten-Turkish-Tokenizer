@@ -1,0 +1,58 @@
+lemma	tur	taban_yuzeyi	kosul	tanik	denetim	karar
+kitap	ad	kitab	ünlüyle başlayan çekim	kitabı	kitaptan	b köke aittir
+ağaç	ad	ağac	ünlüyle başlayan çekim	ağaca	ağaçta	c köke aittir
+kanat	ad	kanad	ünlüyle başlayan çekim	kanadı	kanattan	d köke aittir
+çocuk	ad	çocuğ	ünlüyle başlayan çekim	çocuğun	çocuklar	ğ köke aittir
+renk	ad	reng	ünlüyle başlayan çekim	rengi	renkten	nk > ng
+hukuk	ad	hukuk	ünlü başlangıcı	hukuku	hukukta	yumuşamaz
+park	ad	park	ünlü başlangıcı	parkı	parkta	k korunur
+saç	ad	saç	ünlü başlangıcı	saçı	saçtan	ç korunur
+süt	ad	süt	ünlü başlangıcı	sütü	sütten	t korunur
+dip	ad	dib	ünlü başlangıcı	dibi	dipte	tek heceli yumuşama tanığı
+gök	ad	göğ	ünlü başlangıcı	göğü	gökte	tek heceli yumuşama tanığı
+ağız	ad	ağz	ünlüyle başlayan iyelik/durum	ağzım	ağızda	ikinci hecenin dar ünlüsü düşer
+burun	ad	burn	ünlüyle başlayan iyelik/durum	burnu	burundan	ünlü düşer
+şehir	ad	şehr	ünlüyle başlayan iyelik/durum	şehrin	şehirler	ünlü düşer
+akıl	ad	akl	ünlüyle başlayan iyelik/durum	aklı	akılda	ünlü düşer
+omuz	ad	omz	ünlüyle başlayan iyelik/durum	omzum	omuzdan	ünlü düşer
+kahır	ad	kahr	ünlü başlangıcı	kahrı	kahırdan	ünlü düşer
+karın	ad	karn	gövde bölgesi anlamı	karnım	karınlar	ünlü düşer. kar+ın ayrıca mümkün
+oyun	ad	oyun	ünlü başlangıcı	oyunu	oyunda	ünlüsü korunan denetim
+hak	ad	hakk	ünlü başlangıcı	hakkı	haklar	ünsüz ikizleşmesi
+his	ad	hiss	ünlü başlangıcı	hissi	hisler	ünsüz ikizleşmesi
+ret	ad	redd	ünlü başlangıcı	reddi	retler	ikizleşme ve ötümlüleşme birlikte
+af	ad	aff	ünlü başlangıcı	affı	aftan	ünsüz ikizleşmesi
+saat	ad	saat	ilk uyumlu ek	saatler	saatten	ince uyum
+harf	ad	harf	ilk uyumlu ek	harfler	harften	ince uyum
+kalp	ad	kalb	ünlü başlangıcı	kalbi	kalpler	ince uyum ve yumuşama
+gol	ad	gol	ilk uyumlu ek	golü	goller	ince yuvarlak seçim
+rol	ad	rol	ilk uyumlu ek	rolü	rolde	ince yuvarlak seçim
+sol	ad	sol	müzik notası anlamı	solü	sol anahtarı	ince uyum anlam kaydına bağlı
+sol	ad	sol	yön anlamı	solu	sola	kalın uyum
+su	ad	su	iyelik ve tamlayan	suyum	suyun	iyelikte ve tamlayanda y aileye özgüdür
+can suyu	birleşik_ad	can suyu	hâl eki	can suyuna	can suyum	birleşik işareti ve iyeliği çözümde ayrı tut
+zeytinyağı	birleşik_ad	zeytinyağı	hâl eki	zeytinyağını	zeytinyağım	iyelik değiştirme sınaması
+ben	adıl	ban	yönelme	bana	bende	sadece belirli hâl
+sen	adıl	san	yönelme	sana	senden	sadece belirli hâl
+o	adıl	o	çoğul	onlar	ona	bu ailede ek yüzeyine n katılır
+bu	adıl	bu	ayrılma	bundan	bunlar	zamir ailesinin n geçişi
+şu	adıl	şu	tamlayan	şunun	şunda	n geçişi
+git	fiil	gid	ünlü başlangıcı	gidiyor	gitti	ünsüz başlangıcında t
+et	fiil	ed	ünlü başlangıcı	edecek	etti	yardımcı fiil birleşikleri ayrıca
+tat	fiil	tad	ünlü başlangıcı	tadıyor	tattı	fiilde yumuşama
+de	fiil	di	belirli y’li biçimler	diyecek	der	daralma bütün eklere genellenmez
+ye	fiil	yi	belirli y’li biçimler	yiyen	yer	yiyip/deyip karşılaştır
+başla	fiil_gövdesi	başlı	şimdiki zaman	başlıyor	başlayan	daralan ünlü taban yüzeyinde
+bekle	fiil_gövdesi	bekli	şimdiki zaman	bekliyor	bekleyen	daralan ünlü taban yüzeyinde
+oyna	fiil_gövdesi	oynu	şimdiki zaman	oynuyor	oynayacak	yuvarlak daralma
+söyle	fiil_gövdesi	söylü	şimdiki zaman	söylüyor	söyleyen	yuvarlak daralma
+gel	fiil	gel	geniş zaman	gelir	gelmez	yüksek ünlü sınıfı
+al	fiil	al	geniş zaman	alır	almaz	yüksek ünlü sınıfı
+kal	fiil	kal	geniş zaman	kalır	kalmaz	yüksek ünlü sınıfı
+yaz	fiil	yaz	geniş zaman	yazar	yazmaz	alçak ünlü sınıfı
+gör	fiil	gör	geniş zaman	görür	görmez	yüksek yuvarlak
+oku	fiil	oku	geniş zaman	okur	okumaz	yalnız r
+dört	sayı	dörd	ünlü başlangıcı	dördüncü	dörtte	harfli ve rakamlı gösterim ayrıdır
+çok	nicelik	çoğ	belirli çekim ve türetimler	çoğu	çoktan	sözlüksel dağılım
+küçük	sıfat	küçü	belirli küçültmeler	küçücük	küçükler	son k bu türetimde düşer
+az	sıfat	azı	küçültme	azıcık	azdan	ünlü türemesi. Yüzey tahsisi proje kararıdır

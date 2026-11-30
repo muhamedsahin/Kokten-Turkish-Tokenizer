@@ -1,0 +1,37 @@
+id	girdi	hedef_veya_katman	beklenen_davranis	yanlis_karar
+Y01	Ankara’ya gidildi.	Özel ad	Ankara · ’ · ya (DAT). Kesme kendi ham aralığında.	Kıvrımlı kesmeyi düz kesmeye dönüştürerek çözmek.
+Y02	Ankara'ya gidildi.	Özel ad	Ankara · ' · ya (DAT). Y01 ile aynı dilbilgisel özellik.	İki yazımın baytlarını eşitlemek.
+Y03	Zonguldak’a döndü.	Yazı/ses	Yazılı kökte k kalır, okunuş kök değişimi için kanıttır.	Zonguldağ metni üretmek.
+Y04	Türkçenin sesleri	Dil adı	Türkçe + nin, isteğe bağlı iç analiz Türk + çe. Kesme yok.	Özel ad sezgisini tüm türetimlere taşımak.
+Y05	Ankaralılar geldi.	Yapım	Ankara + lı + lar. Özel addan türeme.	Yapay kesme eklemek.
+Y06	Türk Dil Kurumuna yazdı.	Kurum	Resmî yazımda kesmesiz kurum adını ve gruptaki boşlukları koru.	Kurum adını tek ham sözcük saymak.
+Y07	TBMM’ye gitti.	Kısaltma	Son harf me okunur. Yönelme eki ye yüzeyini alır.	Son yazılı harfi ünsüz gibi ele almak.
+Y08	TÜBİTAK’ta çalışıyor.	Kısaltma	Sözcük gibi okunur. Sert bitiş bulunma ekinde ta biçimini seçer.	Harf harf okuma dayatmak.
+Y09	3’te buluşalım.	Sayı	üç → te. 3 yüzeyi aynen kalır.	Rakamı metinde üç ile değiştirmek.
+Y10	6’ya kadar say.	Sayı	altı → ya. Rakamın son sesini okunuştan bul.	6a biçimine normalleştirmek.
+Y11	2024’te başladı.	Yıl	iki bin yirmi dört → te.	Son rakamın şekline göre karar vermek.
+Y12	2’nci katta.	Sıra sayısı	ikinci okunuşu ve nci yüzeyi ilişkilidir.	2. ve 2’nci yüzeylerini birleştirmek.
+Y13	1.234,50 TL ödedi.	Sayısal yazım	Binlik ve ondalık ayıracı sayısal etiketle koru.	Virgülü her durumda sözcük sonu saymak.
+Y14	Saat 09.30’da görüşelim.	Saat	Saat alanı 09.30, ayrı kesme ve da. Gözlenen da, otuz okunuşuyla uyumlu.	İç noktayı cümle sonu yapmak.
+Y15	Bunu sen de mi gördün?	Parçacık	de ve mi bağımsız yazım birimleri, önceki sözcükle bağ oluştur.	Tüm diziyi sende biçimine indirmek.
+Y16	Sende mi kaldı?	Çekim	Sen + de ve ayrı mi.	Yer durumunu katkı bağlacı yapmak.
+Y17	Oysaki haberim vardı.	Kalıplaşma	Oysaki için sözlükte bütün okuma aç.	Tüm ki sonlarını bağlaç diye koparmak.
+Y18	Hâlâ burada mı?	Düzeltme işareti	Hâlâ ile hala ayrı girişlere gidebilir, işaret korunur.	Harf üzerindeki işareti silmek.
+Y19	IĞDIR ve İZMİR	Büyük/küçük	Arama görünümü ığdır ve izmir, yüzey büyük harflidir.	I ve İ için aynı dönüşümü yapmak.
+Y20	göl	Birleşen işaret	o + U+0308 tek görünür harftir. NFC aramasında göl bulunur. Özgün iki kod noktası saklanır.	Çözülmüş metinde tek kod noktasına indirgemek.
+Y21	👩‍💻 geldi.	Emoji	Bir görünür emoji kümesi, içinde ZWJ vardır.	İç parçayı Türkçe ek diye yorumlamak.
+Y22	#kitaplardan bahsetti.	Etiket	# korunur, içeride kitap + lar + dan adayı.	Konu etiketi işaretini atmak.
+Y23	@kitaplar yazmış.	Kullanıcı adı	Kullanıcı adı ham birimdir, içteki lar için zorunlu çoğul yok.	Kişi tanımlayıcısını parçalamak.
+Y24	https://ornek.org/ki?x=de	Adres	URL alanı korunur, içindeki ki ve de gramer adayı açmaz.	Sorgu dizesini bağlaç sanmak.
+Y25	Kâr payı bu ay düştü.	Anlam ayrımı	kâr ve kar ayrı adaylar, uzunluk işareti korunur.	Sözlükte birini diğerine indirgemek.
+Y26	gelicem yarın	Gündelik	Özgün gelicem korunur, geleceğim için düzeltme önerisi yan kayıttır.	Standart biçimi yüzeymiş gibi raporlamak.
+Y27	cok guzel	ASCII yazım	Çok güzel okuması önerilebilir, ham girdi değişmez.	Dönüş yolunda Türkçe harf uydurmak.
+Y28	download ettim	Dil karışımı	İngilizce taban ve ayrı et + ti + m, öbek bağı olabilir.	İngilizce gövdeyi Türkçe eklere zorlamak.
+Y29	masmavi bir kapı	Pekiştirme	mas + mavi ilişkisi işaretlenebilir, renk tabanı mavi.	Sondan ek arayanın mas kökünü seçmesi.
+Y30	kitap mitap istemem	İkileme	İkinci öğe m’li yankı, iki yazım birimi ve boşluk korunur.	mitap için kanıtsız kalıcı kök oluşturmak.
+Y31	yardım etti	Yardımcı fiil	İki sözcük bir eylem öbeği kurar. İkinci sözcük et + ti.	Boşluğu kaldırmak.
+Y32	hissetti	Birleşik eylem	Sözlüksel hisset + ti, iç yapı ayrı kaydedilebilir.	Her etti dizisinde sabit kesim yapmak.
+Y33	30 kg	Birim	Sayı ve ölçü birimini boşlukla sakla.	kg'yi bir Türkçe kök sanmak.
+Y34	Hep yan yana yürüdük.	İkileme	Öbek bağı ile iki ham sözcük aralığını birlikte tut.	Sözcükleri tek aralıkta eritmek.
+Y35	Işık   söndü.	Boşluk	Aradaki üç U+0020 bire bir dönmeli.	Boşlukları teke indirmek.
+Y36	“ev”...	Noktalama	Tırnaklar ve üç noktanın özgün dizisi korunur.	Üç noktayı U+2026 yapmak.

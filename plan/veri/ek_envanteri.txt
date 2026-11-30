@@ -1,0 +1,115 @@
+ek_id	aile	girdi	cikti	sema	ornek_yuzey	ornek_parcalari	dagilim_ve_karar
+PL	ad_çekimi	ad	ad	lAr	kıyılar	kıyı+lar	Çokluk. İyelikten önce. Kişi çokluğu ile aynı ses dizisini paylaşır.
+P1SG	iyelik	ad	ad	(I)m	odam	oda+m	Ünsüz tabandan sonra yüksek ünlü görünür. İyelik sahibi ben.
+P2SG	iyelik	ad	ad	(I)n	defterin	defter+in	İyelik sahibi sen. Tamlayan ile örtüşebilir.
+P3SG	iyelik	ad	ad	(s)I	çantası	çanta+sı	Ünlüden sonra s. Bazı birleşiklerde görünüşü aynı olan bir işaret vardır.
+P1PL	iyelik	ad	ad	(I)mIz	sözümüz	söz+ümüz	Sahip çoğuldur. Sahip olunanın sayısı ayrıca kodlanır.
+P2PL	iyelik	ad	ad	(I)nIz	arabanız	araba+nız	Çoğul veya saygı kullanımı bağlamsal bilgidir.
+P3PL	iyelik	ad	ad	lArI / I	evleri	ev+leri	Sahip çoğulluğu. Çokluk açıkça işaretliyse üst üste iki lAr arama. Alternatif çözüm sakla.
+ACC	durum	ad	ad	(y)I / nI	suyu	su+yu	Belirli nesne. Üçüncü kişi iyeliğinden sonra n’li biçim.
+DAT	durum	ad	ad	(y)A / nA	kutuya	kutu+ya	Hedef. Zamirlerde bana, sana kök değişkesi var.
+LOC	durum	ad	ad	DA / nDA	sınıfta	sınıf+ta	Bulunma. Ayrı yazılan da bağlacından ayır.
+ABL	durum	ad	ad	DAn / nDAn	köyden	köy+den	Kaynak, karşılaştırma gibi roller bağlama kalır.
+GEN	durum	ad	ad	(n)In	kapının	kapı+nın	Tamlayan. ben ve biz için -im, su için -yun biçimini denetle.
+INS	durum	ad	ad	(y)lA	kalemle	kalem+le	Araç veya birliktelik. Ayrı ile sözcüğüyle ilişkilendir.
+EQU	durum_zarf	ad	belirteç	CA	bence	ben+ce	Bakış açısı. Dil adı ve küçültme işlevlerini ayrı tut.
+REL_KI	ilgi	ad_durum_zaman	sıfat_adıl	ki / kü	odadaki	oda+da+ki	Bulunma, tamlayan ve belirli zaman tabanları. sonrasında ad çekimi yeniden açılabilir.
+COP_PAST	ek_fiil	yüklem	yüklem	(y)DI	sakindi	sakin+di	Önceden çekimli fiile de bağlanabilir. idi ayrı yazılabilir.
+COP_EVID	ek_fiil	yüklem	yüklem	(y)mIş	hazırmış	hazır+mış	Aktarılan veya fark edilen durum. imiş karşılığı.
+COP_COND	ek_fiil	yüklem	yüklem	(y)sA	yeniyse	yeni+yse	ise karşılığı. Fiilin doğrudan dilek-şartıyla eşsesli.
+COP_KEN	ek_fiil	yüklem	belirteç	(y)ken	evdeyken	ev+de+yken	iken karşılığı. ken parçası ünlü uyumuyla değişmez.
+COP_DIR	bildirme	yüklem	yüklem	DIr	iyidir	iyi+dir	Bildirme, çıkarım veya genelleme. Ettirgenlik ile ayrı işlev.
+Q	soru	önceki_öbek	parçacık	mI	muydu	mu+ydu	Ayrı yazılan soru parçacığı. Kendi üzerinde ek-fiil veya kişi taşıyabilir.
+ADD_DE	bağlaç	önceki_öbek	bağlaç	dA	de	de	Ayrı yazılır. Sertleşme göstermez. Tek başına bu satır yapışık yazımı meşrulaştırmaz.
+CONJ_KI	bağlaç	tümce	bağlaç	ki	ki	ki	Ayrı yazılan bağlaç. Kalıplaşmış sözcükler sözlükten gelir.
+PASS	çatı	fiil	fiil	(I)l / (I)n / n	silindi	sil+in+di	Edilgen. Seçim kök ve son sesle kısıtlı. Dönüşlüyle çakışır.
+CAUS	çatı	fiil	fiil	DIr / t / Ir / Ar / It	pişirdi	piş+ir+di	Ettirgen. Kök sınıfını izle. Ettirgen yinelenirse her katmanda yeni katılımcı ihtimali.
+REFL	çatı	fiil	fiil	(I)n	tarandı	tara+n+dı	Dönüşlü. Failin kendi üzerindeki eylemi. Sözlükselleşme kontrolü.
+RECIP	çatı	fiil	fiil	(I)ş	yazıştı	yaz+ış+tı	İşteş veya ortaklaşa eylem. Her ş sonu bu işlevi taşımaz.
+NEG	kutupluluk	fiil	fiil	mA / m	gelmedi	gel+me+di	Olumsuz. Şimdiki zaman yüzey politikasında m kullanılır.
+ABLE	yeterlik	fiil	fiil	(y)Abil	yürüyebilir	yürü+yebil+ir	Olumlu yeterlik. Bu sürümde birleşik birim.
+INABIL	yeterlik	fiil	fiil	(y)A	gelemedi	gel+e+me+di	Yetersizlikte NEG ile birlikte açılır. Olumlu istekle karıştırma.
+HASTE	kurallı_birleşik	fiil	fiil	(y)Iver	yazıverdi	yaz+ıver+di	Tezlik. Kalıplaşmış ve bağımsız ver- okumalarını ayır.
+CONT_DUR	kurallı_birleşik	fiil	fiil	(y)Adur	bakadurdu	bak+adur+du	Sürme. Yazı dili ve sıklık etiketi ekle.
+CONT_KAL	kurallı_birleşik	fiil	fiil	(y)Akal	bakakaldı	bak+akal+dı	Sürme veya donakalma. Kalıplaşmış anlamı sakla.
+CONT_GEL	kurallı_birleşik	fiil	fiil	(y)Agel	süregeldi	sür+egel+di	Geçmişten bugüne süreklilik. Kullanımı sınırlı.
+NEAR	kurallı_birleşik	fiil	fiil	(y)Ayaz	düşeyazdı	düş+eyaz+dı	Yaklaşma. Seyrek biçimi ayrı dilimde izle.
+PAST	zaman	fiil	yüklem	DI	baktı	bak+tı	Geçmiş. Ardından iyelik kökenli kişi dizisi.
+EVID	zaman_görünüş	fiil	yüklem	mIş	duymuş	duy+muş	Dolaylılık, sonuç veya sonradan fark etme. Sıfat-fiil eşseslisi var.
+PROG	görünüş	fiil	yüklem	(I)yor	gülüyor	gül+üyor	Ünsüz tabanda yüksek ünlü. Daralan ünlülü tabanda -yor.
+PROG_MAKTA	görünüş	fiil	yüklem	mAktA	artmakta	art+makta	Resmî sürerlik okumasını aday yap. Mastar + bulunma da mümkündür.
+FUT	zaman	fiil	yüklem	(y)AcAk	arayacak	ara+yacak	Ünlü başlangıçlı kişiden önce k yumuşayabilir. Sıfat-fiil eşseslisi var.
+AOR	geniş_zaman	fiil	yüklem	r / Ar / Ir	alır	al+ır	Ünlü sonunda r. Ünsüzde sınıf seçimi sözlüksel olabilir.
+AOR_NEG	geniş_zaman	olumsuz_fiil	yüklem	z / Ø	gelmez	gel+me+z	Birinci kişide gelmem, gelmeyiz. Ø yüzey tokenı üretmez.
+NEC	kip	fiil	yüklem	mAlI	gitmeli	git+meli	Gereklilik. Eşsesli isim-fiil + sıfat türetimiyle karıştırma.
+COND	kip	fiil	yüklem	sA	gelse	gel+se	Dilek veya şart. İkinci zamanın ardından ek-fiil koşulu ayrı etiketlenir.
+OPT	kip	fiil	yüklem	(y)A	gidesin	gid+e+sin	İstek. Birinci çoğulda özel sonluk görülür.
+IMP2SG	emir	fiil	yüklem	Ø	bak	bak	Yalın emir. Sıfır yüzey özel kimlik almaz.
+IMP2PL	emir	fiil	yüklem	(y)In / (y)InIz	okuyunuz	oku+yunuz	Çoğul veya nezaket. Uzun ve kısa biçim.
+IMP3SG	emir	fiil	yüklem	sIn	baksın	bak+sın	Üçüncü kişiye yönelik emir veya dilek.
+IMP3PL	emir	fiil	yüklem	sInlAr	gelsinler	gel+sinler	Başlangıç politikasında bütün kişi-emir sonluğu.
+AGR1SG_A	kişi_A	yüklem	yüklem	(y)Im	öğretmenim	öğretmen+im	Zamir kökenli dizi. İyelikten bağlamla ayrılır.
+AGR2SG_A	kişi_A	yüklem	yüklem	sIn	gelirsin	gel+ir+sin	Zamir kökenli dizi.
+AGR1PL_A	kişi_A	yüklem	yüklem	(y)Iz	iyiyiz	iyi+yiz	Olumsuz geniş zamanda da görülür.
+AGR2PL_A	kişi_A	yüklem	yüklem	sInIz	gelirsiniz	gel+ir+siniz	Saygı veya çokluk okuması cümleye bağlı.
+AGR1SG_B	kişi_B	yüklem	yüklem	m	geldim	gel+di+m	Geçmiş ve doğrudan şarttan sonra.
+AGR2SG_B	kişi_B	yüklem	yüklem	n	bilsen	bil+se+n	Geçmiş ve şart dizisi.
+AGR1PL_B	kişi_B	yüklem	yüklem	k	gördük	gör+dü+k	Geçmiş ve şart dizisi. -DIk sıfat-fiil/isimleştirme karşılığıyla eşsesli.
+AGR2PL_B	kişi_B	yüklem	yüklem	nIz	baktınız	bak+tı+nız	Geçmiş ve şart dizisi.
+AGR3PL	kişi	yüklem	yüklem	lAr	geldiler	gel+di+ler	Çokluk ekinin yüklemdeki karşılığı. Bazı birleşik çekimlerde yeri değişir.
+OPT1PL	kişi_istek	istek	yüklem	lIm	bakalım	bak+a+lım	İstek birinci çoğul sonluğu.
+NEG_AOR1SG	kişi_geniş	olumsuz_geniş	yüklem	m	yazmam	yaz+ma+m	Geniş zamanın sıfır gerçekleşmesi sonrasında.
+INF_MAK	fiilimsi	fiil	ad	mAk	koşmak	koş+mak	Mastar. Ad çekimine geçişi sınırlıdır.
+VN_MA	fiilimsi	fiil	ad	mA	okumayı	oku+ma+yı	Eylem adı. Olumsuzlukla görev ve konum farklıdır.
+VN_IS	fiilimsi	fiil	ad	(y)Iş	yürüyüş	yürü+yüş	Eylemin tarzı veya adı. Sözlükselleşme ve işteşlikle kesişir.
+PT_AN	fiilimsi	fiil	sıfat_ad	(y)An	koşan	koş+an	Eyleyeni niteleyen ortaç. Adlaşabilir.
+NMLZ_DIK	fiilimsi	fiil	ad_sıfat	DIk	geldiğimi	gel+diğ+im+i	Yan cümle veya ilgi tümcesi. İyelik yan cümle öznesiyle ilişkilidir.
+PT_FUT	fiilimsi	fiil	ad_sıfat	(y)AcAk	varacağım	var+acağ+ım	Gelecek ortaç veya adlaştırma. Yüklem FUT ile aynı yüzey.
+PT_MIS	fiilimsi	fiil	sıfat_ad	mIş	solmuş	sol+muş	Niteleme bağlamı. Ana tümce EVID de aynı yüzeyi verir.
+PT_AOR	fiilimsi	fiil	sıfat_ad	r / Ar / Ir	akar	ak+ar	Niteleyici geniş zaman. Örneğin akar su.
+PT_NEG_AOR	fiilimsi	olumsuz_fiil	sıfat_ad	z	bitmez	bit+me+z	Niteleme veya kalıplaşma. Çekimli geniş zaman ayrıca adaydır.
+CV_IP	ulaç	fiil	belirteç	(y)Ip	okuyup	oku+yup	Ardışıklık veya bağlama. İkinci eylemin bağlamını kaydet.
+CV_ARAK	ulaç	fiil	belirteç	(y)ArAk	gülerek	gül+erek	Tarz veya eşzamanlılık.
+CV_INCA	ulaç	fiil	belirteç	(y)IncA	varınca	var+ınca	Zaman ilişkisi. Dört yönlü uyum ilk ünlüde.
+CV_MADAN	ulaç	fiil	belirteç	mAdAn	bakmadan	bak+madan	Bu politikada bütün olumsuz ulaç. Eylem adı ve ayrılma çözümü ayrı adaydır.
+CV_ALI	ulaç	fiil	belirteç	(y)AlI	gideli	gid+eli	Başlangıçtan beri anlamı. Kök yumuşamasını izle.
+CV_DIKCA	ulaç	fiil	belirteç	DIkçA	baktıkça	bak+tıkça	Yineleme veya derecelenme.
+CV_MAKSIZIN	ulaç	fiil	belirteç	mAksIzIn	durmaksızın	dur+maksızın	Olumsuz tarz. Bu sürümde bütün alınır.
+CV_A	ulaç	fiil	belirteç	(y)A	güle	gül+e	Güle güle gibi tekrarlı yapıda. İstek eşseslisi var.
+AGENT_CI	ad_yapımı	ad	ad	CI	sütçü	süt+çü	Uğraş, satıcı, eğilim. c/ç sertliği ve ünlü uyumu.
+WITH_LI	ad_yapımı	ad	sıfat_ad	lI	kumlu	kum+lu	Bir özelliğe sahip olma, köken veya mensubiyet.
+WITHOUT	ad_yapımı	ad	sıfat	sIz	tuzsuz	tuz+suz	Yokluk. Olumsuz fiil ile karıştırma.
+NESS	ad_yapımı	ad_sıfat	ad	lIk	gençlik	genç+lik	Durum, yer, araç veya ölçü. Sözlüksel anlam ayrıca tutulabilir.
+DIM_CIK	ad_yapımı	ad_sıfat	ad_sıfat	CIk	evcik	ev+cik	Küçültme. Bazı tabanlarda ünsüz düşmesi veya ünlü türemesi sözlükseldir.
+DIM_CAGIZ	ad_yapımı	ad	ad	cAğIz	çocukcağız	çocuk+cağız	Şefkat veya acıma. Sabit başlangıç c.
+LANG_CA	ad_yapımı	özel_ad	ad_belirteç	CA	Türkçe	Türk+çe	Dil adı. Eşitlik ve derecelendirme ayrı okumadır.
+DEG_CA	ad_yapımı	sıfat	sıfat_belirteç	CA	genişçe	geniş+çe	Yaklaşık derece veya tarz.
+SIM_MSI	ad_yapımı	ad_sıfat	sıfat	(I)msI	yeşilimsi	yeşil+imsi	Benzerlik. Ünlülü veya ünsüzlü bağlantı tanıkla doğrulanır.
+SIM_MTRAK	ad_yapımı	sıfat	sıfat	mtırak	sarımtırak	sarı+mtırak	Yüzey örneklerini sözlüksel aileyle denetle.
+FELLOW_DAS	ad_yapımı	ad	ad	DAş	yurttaş	yurt+taş	Ortaklık. Meslektaş gibi uyum dışı biçimler sözlüksel.
+REL_SAL	ad_yapımı	ad	sıfat	sAl	yapısal	yapı+sal	İlişki veya nitelik. Sözlükselleşmiş tabanlar ayrıca değerlendirilir.
+VERB_LA	fiil_yapımı	ad	fiil	lA	tuzladı	tuz+la+dı	Addan eylem. Vasıta ekiyle eşsesli.
+BECOME	fiil_yapımı	ad_sıfat	fiil	lAş	sakinleşti	sakin+leş+ti	Duruma geçme. Başlangıçta tek yapım birimi.
+ACQUIRE	fiil_yapımı	ad_sıfat	fiil	lAn	evlendi	ev+len+di	Edinme veya duruma girme. -lA + çatı seçeneği anlamla tartılır.
+TOOL_ACAK	ad_yapımı	fiil	ad	(y)AcAk	açacak	aç+acak	Alet adı. Gelecek veya ortaç okumasından ayrılır.
+NOUN_GI	ad_yapımı	fiil	ad	GI	örgü	ör+gü	Sonuç veya araç. Dizilim ve k/g sözlüksel aileyle denetlenir.
+NOUN_GIN	sıfat_yapımı	fiil	sıfat	GIn	durgun	dur+gun	Durum bildiren sıfat. Her fiile genişletilmez.
+NOUN_IK	sıfat_yapımı	fiil	sıfat_ad	(I)k	kırık	kır+ık	Sonuç durumu. Eşsesli basit tabanlar sözlükte kalır.
+NOUN_IM	ad_yapımı	fiil	ad	(I)m	seçim	seç+im	Eylem veya sonuç adı. İyelik ile eşsesli.
+NOUN_ICI	ad_yapımı	fiil	ad_sıfat	(y)IcI	yüzücü	yüz+ücü	Yapan kişi veya araç. Addan yapan -CI ile ayrım.
+NOUN_GAC	ad_yapımı	fiil	ad	GAç	süzgeç	süz+geç	Araç adı. Sınırlı sözlüksel üretkenlik.
+NOUN_TI	ad_yapımı	fiil	ad	tI	belirti	belir+ti	Sonuç veya iz adı. Eşsesli geçmiş zaman ad bağlamından ayrılır.
+ORD	sayı_yapımı	sayı	sıra_sayısı	(I)ncI	altıncı	altı+ncı	Sıra sayısı. Rakamlı biçimde okunuş kaydı.
+DIST	sayı_yapımı	sayı	üleştirme	(ş)Ar	ikişer	iki+şer	Ünlülü sayıdan sonra ş. dört için dörder.
+GROUP_IZ	sayı_yapımı	sayı	ad	(I)z	üçüz	üç+üz	Belirli sayılarda topluluk. Sözlüğe dayalı.
+KIN_GIL	ad_yapımı	kişi_aile	ad	gil	teyzemgil	teyze+m+gil	Aile veya çevre. İyelikten sonra da gelir. Hedef taban kısıtlıdır.
+TIME_LEYIN	zarf_yapımı	zaman_adı	belirteç	leyin	sabahleyin	sabah+leyin	Zaman bildirir. Taban listesiyle açılır.
+TIME_LARI	zarf_yapımı	zaman_adı	belirteç	lArI	akşamları	akşam+ları	Yinelenen zaman. İyelik/çoğul okumasıyla çakışabilir.
+COLLECT_CA	zarf_yapımı	ad	belirteç	CA	ailece	aile+ce	Toplu katılım. Diğer CA işlevleriyle karıştırma.
+APPROX_CASI	ulaç	yüklem	belirteç	CAsInA	koşarcasına	koş+ar+casına	Benzer tarz. Başlangıç politikası casına kısmını bir alır.
+CV_ASIYA	ulaç	fiil	belirteç	(y)AsIyA	doyasıya	doy+asıya	Derece ve sınır. Dar taban dağılımı.
+PT_ASI	fiilimsi	fiil	sıfat_ad	(y)AsI	görülesi	gör+ül+esi	Değer veya istek niteleyicisi. Kalıp eğilimi kaydedilir.
+DEVER_GAN	sıfat_yapımı	fiil	sıfat	GAn	çalışkan	çalış+kan	Eğilim bildiren sınırlı türetim.
+EVENT_GIN	ad_yapımı	fiil	ad	GIn	baskın	bas+kın	Olay/eylem adı. Sıfat işlevi ve sözlükselleşme ayrıca.
+AGENT_DAR	ad_yapımı	ad	ad	dar / tar	veznedar	vezne+dar	Alıntı ek. Yalnız tanıklı sözlük ailesi.
+COP_NEG	olumsuz_yüklem	yüklem	yardımcı	değil	değildi	değil+di	Ayrı yazılan olumsuz yüklem öğesi, ek-fiil veya kişi alır.

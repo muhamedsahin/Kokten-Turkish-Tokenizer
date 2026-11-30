@@ -1,0 +1,84 @@
+ek_id	yuzey	taban_ornegi	sozcuk	secim
+PL	lar	dal	dallar	kalın
+PL	ler	göl	göller	ince
+LOC	da	dal	dalda	kalın ve ötümlü
+LOC	de	göl	gölde	ince ve ötümlü
+LOC	ta	taş	taşta	kalın ve sert
+LOC	te	süt	sütte	ince ve sert
+LOC	nda	kapısı	kapısında	üçüncü kişi iyeliği ve kalın uyum
+LOC	nde	evi	evinde	üçüncü kişi iyeliği ve ince uyum
+ABL	dan	dal	daldan	kalın ve ötümlü
+ABL	den	göl	gölden	ince ve ötümlü
+ABL	tan	taş	taştan	kalın ve sert
+ABL	ten	süt	sütten	ince ve sert
+ABL	ndan	kapısı	kapısından	üçüncü kişi iyeliği
+ABL	nden	evi	evinden	üçüncü kişi iyeliği
+ACC	ı	dal	dalı	arka düz
+ACC	i	ev	evi	ön düz
+ACC	u	yol	yolu	arka yuvarlak
+ACC	ü	göl	gölü	ön yuvarlak
+ACC	yı	kapı	kapıyı	ünlü sonu
+ACC	yi	gemi	gemiyi	ünlü sonu
+ACC	yu	kutu	kutuyu	ünlü sonu
+ACC	yü	köprü	köprüyü	ünlü sonu
+ACC	nı	kapısı	kapısını	iyelik sonrası
+ACC	ni	evleri	evlerini	üçüncü kişi iyeliği okuması
+ACC	nu	kutusu	kutusunu	iyelik sonrası
+ACC	nü	köprüsü	köprüsünü	iyelik sonrası
+DAT	a	dal	dala	kalın ve ünsüz sonu
+DAT	e	ev	eve	ince ve ünsüz sonu
+DAT	ya	kutu	kutuya	kalın ve ünlü sonu
+DAT	ye	gemi	gemiye	ince ve ünlü sonu
+DAT	na	kutusu	kutusuna	iyelik sonrası
+DAT	ne	gözü	gözüne	iyelik sonrası
+P3SG	sı	kapı	kapısı	ünlü sonu arka düz
+P3SG	si	gemi	gemisi	ünlü sonu ön düz
+P3SG	su	kutu	kutusu	ünlü sonu arka yuvarlak
+P3SG	sü	köprü	köprüsü	ünlü sonu ön yuvarlak
+P3SG	yu	su	suyu	sözlüksel istisna
+GEN	im	ben	benim	kişisel zamir istisnası
+GEN	yun	su	suyun	özel y bağlantısı
+AGENT_CI	cı	bal	balcı	ötümlü ve arka düz
+AGENT_CI	ci	demir	demirci	ötümlü ve ön düz
+AGENT_CI	cu	yol	yolcu	ötümlü ve arka yuvarlak
+AGENT_CI	cü	söz	sözcü	ötümlü ve ön yuvarlak
+AGENT_CI	çı	balık	balıkçı	sert ve arka düz
+AGENT_CI	çi	iş	işçi	sert ve ön düz
+AGENT_CI	çu	top	topçu	sert ve arka yuvarlak
+AGENT_CI	çü	süt	sütçü	sert ve ön yuvarlak
+PAST	dı	al	aldı	ötümlü ve arka düz
+PAST	di	gel	geldi	ötümlü ve ön düz
+PAST	du	bul	buldu	ötümlü ve arka yuvarlak
+PAST	dü	gör	gördü	ötümlü ve ön yuvarlak
+PAST	tı	bak	baktı	sert ve arka düz
+PAST	ti	git	gitti	sert ve ön düz
+PAST	tu	tut	tuttu	sert ve arka yuvarlak
+PAST	tü	öt	öttü	sert ve ön yuvarlak
+AOR	ar	yaz	yazar	sözlüksel geniş zaman sınıfı
+AOR	er	iç	içer	sözlüksel geniş zaman sınıfı
+AOR	ır	al	alır	sözlüksel geniş zaman sınıfı
+AOR	ir	gel	gelir	sözlüksel geniş zaman sınıfı
+AOR	ur	bul	bulur	sözlüksel geniş zaman sınıfı
+AOR	ür	gör	görür	sözlüksel geniş zaman sınıfı
+AOR	r	oku	okur	ünlü sonu
+PROG	ıyor	bak	bakıyor	ünsüz sonu arka düz
+PROG	iyor	gel	geliyor	ünsüz sonu ön düz
+PROG	uyor	dur	duruyor	ünsüz sonu arka yuvarlak
+PROG	üyor	gül	gülüyor	ünsüz sonu ön yuvarlak
+PROG	yor	bekli	bekliyor	daralmış yüzey tabanı
+Q	mı	—	mı	önceki sözcüğün son etkili ünlüsü a veya ı
+Q	mi	—	mi	önceki sözcüğün son etkili ünlüsü e veya i
+Q	mu	—	mu	önceki sözcüğün son etkili ünlüsü o veya u
+Q	mü	—	mü	önceki sözcüğün son etkili ünlüsü ö veya ü
+INS	la	dal	dalla	ünsüz sonu ve kalın
+INS	le	göl	gölle	ünsüz sonu ve ince
+INS	yla	oda	odayla	ünlü sonu ve kalın
+INS	yle	köprü	köprüyle	ünlü sonu ve ince
+CAUS	t	oku	okut	köke bağlı ettirgen
+CAUS	tir	kes	kestir	köke bağlı ettirgen
+CAUS	ir	piş	pişir	köke bağlı ettirgen
+CAUS	ar	çık	çıkar	köke bağlı ettirgen
+CAUS	ıt	ak	akıt	köke bağlı ettirgen
+PASS	ıl	yaz	yazıl	ünsüz sonrası
+PASS	in	sil	silin	l sonrası
+PASS	n	yıka	yıkan	ünlü sonrası

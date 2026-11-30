@@ -1,0 +1,63 @@
+id	cumle	hedef	lemma	kok_turu	yuzey_parcalari	gorunen_islevler	karar_ipucu
+B01	Her cuma bir öykü yazar.	yazar	yaz	fiil	yaz+ar	AOR	Zaman zarfı ve nesne eylem okumasını destekler.
+B02	Genç yazar salona girdi.	yazar	yazar	ad	yazar	—	Meslek adı sözlüksel tercih. Tarihsel veya ikincil türetim ayrı katmanda.
+B03	Bahçede üç gül açtı.	gül	gül	ad	gül	—	Sayıyla nitelenen çiçek adı.
+B04	Kameraya bakıp gül!	gül	gül	fiil	gül	—	İkinci tekil emir örtük.
+B05	Kitabı rafa koydum.	Kitabı	kitap	ad	Kitab+ı	ACC	Rafa konan nesne belirtme durumunda.
+B06	Ela’nın kitabı rafta kaldı.	kitabı	kitap	ad	kitab+ı	P3SG	Tamlayan iyelik okumasını destekler.
+B07	Defterin masada kaldı, Ece.	Defterin	defter	ad	Defter+in	P2SG	Seslenme ve yüklem iyelik okumasını destekler.
+B08	Defterin kapağı yırtılmış.	Defterin	defter	ad	Defter+in	GEN	Açık tamlanan.
+B09	O elmayı yeme!	yeme	ye	fiil	ye+me	NEG	Emir örtük.
+B10	Düzenli yeme alışkanlığı edindi.	yeme	ye	fiil	ye+me	VN_MA	İsim tamlamasının ilk öğesi.
+B11	Dün tüneli gördük.	gördük	gör	fiil	gör+dü+k	PAST,AGR1PL_B	Şahıslı yüklem.
+B12	Dün gördüğümüz tünel kapandı.	gördüğümüz	gör	fiil	gör+düğ+ümüz	NMLZ_DIK,P1PL	Ortaç ve yan cümle öznesi.
+B13	Köye varacağım.	varacağım	var	fiil	var+acağ+ım	FUT,AGR1SG_A	Bağımsız yüklem, gelecek ve kişi.
+B14	Varacağım köy haritada yok.	Varacağım	var	fiil	Var+acağ+ım	PT_FUT,P1SG	Nitelenen ad var.
+B15	Ben öğretmenim.	öğretmenim	öğretmen	ad	öğretmen+im	AGR1SG_A	İsim cümlesi.
+B16	Öğretmenim bana kitap verdi.	Öğretmenim	öğretmen	ad	Öğretmen+im	P1SG	Kişi yüklemi verdi, söz konusu kişi benim öğretmenim.
+B17	Sen geldiğinde çay hazırdı.	geldiğinde	gel	fiil	gel+diğ+in+de	NMLZ_DIK,P2SG,LOC	Yan cümlenin öznesi sen.
+B18	Ece geldiğinde çay hazırdı.	geldiğinde	gel	fiil	gel+diğ+i+nde	NMLZ_DIK,P3SG,LOC	Yan cümlenin öznesi Ece. n sağdaki durum ekinde.
+B19	Çocuk evde kaldı.	evde	ev	ad	ev+de	LOC	Bulunma.
+B20	Ev de bu fiyata dâhil.	de	de	bağlaç	de	ADD_DE	Ayrı odak öğesi. Önceki boşluk korunur.
+B21	Masadaki vazo kırıldı.	Masadaki	masa	ad	Masa+da+ki	LOC,REL_KI	Niteleyici türetim.
+B22	Duydum ki yarın dönüyorsun.	ki	ki	bağlaç	ki	CONJ_KI	Bağımsız bağlaç.
+B23	Bu kadar yükü taşıyamadı.	taşıyamadı	taşı	fiil	taşı+ya+ma+dı	INABIL,NEG,PAST	Yetersizlik ile olumsuzluk birlikte.
+B24	Birazdan kapıyı açabilecek.	açabilecek	aç	fiil	aç+abil+ecek	ABLE,FUT	Yeterlik ve gelecek.
+B25	Eve gelemeyiz.	gelemeyiz	gel	fiil	gel+e+me+yiz	INABIL,NEG,AGR1PL_A	Olumsuz geniş zaman sıfır.
+B26	Bu dergi artık çıkmıyor.	çıkmıyor	çık	fiil	çık+m+ıyor	NEG,PROG	Daralma sınırı için proje politikası.
+B27	Çocuk bahçede oynuyor.	oynuyor	oyna	fiil	oynu+yor	PROG	Taban daralması tabanın yüzeyine yazılır.
+B28	Dün hakkımı aldım.	hakkımı	hak	ad	hakk+ım+ı	P1SG,ACC	İkizleşme köke ait.
+B29	Burnumun ucu dondu.	Burnumun	burun	ad	Burn+um+un	P1SG,GEN	Düşen ünlü için yüzey parçası yoktur.
+B30	Suyu yavaş dök.	Suyu	su	ad	Su+yu	ACC	Nesne durumu.
+B31	Çeşmenin suyu kesildi.	suyu	su	ad	su+yu	P3SG	su özel iyelik sınıfı.
+B32	Bana iki bilet ayır.	Bana	ben	adıl	Ban+a	DAT	Düzensiz taban.
+B33	Sana dün yazdım.	Sana	sen	adıl	San+a	DAT	Düzensiz taban.
+B34	Sınıftakiler sıraya girdi.	Sınıftakiler	sınıf	ad	Sınıf+ta+ki+ler	LOC,REL_KI,PL	İlgiden sonra çoğul.
+B35	Duvardakilerden birini seç.	Duvardakilerden	duvar	ad	Duvar+da+ki+ler+den	LOC,REL_KI,PL,ABL	Ad çekimine dönüş.
+B36	Kapılar hızla kapatıldı.	kapatıldı	kapat	fiil	kapat+ıl+dı	PASS,PAST	Fiil tabanı sözlüksel düzeyde kapat.
+B37	Usta çırağa tahtayı kestirdi.	kestirdi	kes	fiil	kes+tir+di	CAUS,PAST	Ek bir yaptıran katılımcı.
+B38	İki komşu sık sık yazışır.	yazışır	yaz	fiil	yaz+ış+ır	RECIP,AOR	Karşılıklı eylem.
+B39	Çocuk aynada tarandı.	tarandı	tara	fiil	tara+n+dı	REFL,PAST	Kendi kendine okuması bağlamda tercih.
+B40	Salon güvenlik ekibince tarandı.	tarandı	tara	fiil	tara+n+dı	PASS,PAST	Açık eyleyici edilgen okumayı destekler.
+B41	Öylece bakakaldım.	bakakaldım	bak	fiil	bak+akal+dı+m	CONT_KAL,PAST,AGR1SG_B	Kurallı birleşik fiil.
+B42	Soruyu çözüverdi.	çözüverdi	çöz	fiil	çöz+üver+di	HASTE,PAST	Tezlik.
+B43	Sütçüler erkenden geldi.	Sütçüler	süt	ad	Süt+çü+ler	AGENT_CI,PL	Meslek türetiminden sonra ad çekimi.
+B44	Yeni tuzluklar aldık.	tuzluklar	tuz	ad	tuz+luk+lar	NESS,PL	Araç adı türetilmiş.
+B45	Deniz giderek sakinleşti.	sakinleşti	sakin	sıfat	sakin+leş+ti	BECOME,PAST	Sıfattan fiil.
+B46	Bekleyen yolcular içeri girdi.	Bekleyen	bekle	fiil	Bekle+yen	PT_AN	Şimdiki zaman dışındaki biçimde taban geniş ünlülü.
+B47	Gülerek el salladı.	Gülerek	gül	fiil	Gül+erek	CV_ARAK	Tarz zarf-fiili.
+B48	İçeri girince ışık yandı.	girince	gir	fiil	gir+ince	CV_INCA	Zaman zarf-fiili.
+B49	Yanıma uğramadan gitti.	uğramadan	uğra	fiil	uğra+madan	CV_MADAN	Bütün ulaç işareti politikası.
+B50	Dosyayı okuyup kapattı.	okuyup	oku	fiil	oku+yup	CV_IP	Ünlüyle biten kökte y'li ek.
+B51	Yol açık mıydı?	mıydı	mı	parçacık	mı+ydı	Q,COP_PAST	Parçacık başında bağımsız sözcük.
+B52	Evinizde miydiniz?	miydiniz	mi	parçacık	mi+ydi+niz	Q,COP_PAST,AGR2PL_B	Kişi ve birleşik kip soru üzerinde.
+B53	O sırada evdeydik.	evdeydik	ev	ad	ev+de+ydi+k	LOC,COP_PAST,AGR1PL_B	Ad yükleminde ek-fiil.
+B54	İki masaya üçer bardak koy.	üçer	üç	sayı	üç+er	DIST	Üleştirme.
+B55	Dördüncü durakta indim.	Dördüncü	dört	sayı	Dörd+üncü	ORD	dört tabanının dörd yüzeyi.
+B56	Kilerde bir açacak buldum.	açacak	aç	fiil	aç+acak	TOOL_ACAK	Alet adı.
+B57	Bakkal dükkânı erken açacak.	açacak	aç	fiil	aç+acak	FUT	Gelecek yüklem.
+B58	Dükkânı açacak kişi yolda.	açacak	aç	fiil	aç+acak	PT_FUT	Sıfat-fiil.
+B59	Şişedeki zeytinyağını süzdüm.	zeytinyağını	zeytinyağı	birleşik_ad	zeytinyağı+nı	ACC	Bütün birleşik sözlük tabanı.
+B60	O yıllarda yalnız yaşardı.	yalnız	yalnız	belirteç	yalnız	—	Son harflerden yapay ek çıkarma.
+B61	Kavun bugün çok tatlı.	Kavun	kavun	ad	Kavun	—	Sonun benzerliği iyelik kanıtı sayılmaz.
+B62	Bir paket makarna aldım.	makarna	makarna	ad	makarna	—	İç diziden gelişigüzel ek çıkarma.

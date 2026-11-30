@@ -1,0 +1,42 @@
+KÖKTEN YÜZEYE VE YÜZEYDEN KÖKE
+
+Kuralı hangi sırayla uygularız?
+Önce sözcüğün aday sözlük girişini ve ek işlevini belirle. Sonra o girişin koşullu gövdesini, ekin bağlantı ünsüzünü ve uyuma tabi seslerini seç. Elde edilen yazımı girdiyle karşılaştır. Bir sonraki ek için artık oluşmuş ses dizisini kullan. İleri üretim ile ters çözümleme aynı istisna kaydını kullanmalıdır. Kökü bütün eklerden önce bir kez değiştirmek “kitaplarım”da gereksiz yumuşama üretir. Kitap + lar + ım yolunda kitap korunur, kitap + ım yolunda kitabım çıkar.
+
+Ünlü seçimi için küçük tablo
+Son etkili ünlü     A ailesi     I ailesi      çoğul ve iyelik tanığı
+a, ı                a            ı             dal-lar, dal-ım
+e, i                e            i             ev-ler, ev-im
+o, u                a            u             yol-lar, yol-um
+ö, ü                e            ü             göz-ler, göz-üm
+
+Yerel ek tablosundaki A ve I, ünlü uyumuna göre seçilen sesleri gösterir. Normal yazıda geçen büyük I harfini bir değişkenle karıştırmamak için şema ile yüzey ayrı alanlardadır. Ek şemasında D → d/t, C → c/ç. Bazı türetimlerde G → g/k için sözlüksel izin de gerekir. “(y)” ilgili ekin ünlü sonrasında görülebilen bağlantısını gösterir. Ø görünmeyen dilbilgisel değerdir. Tablolar örnek sınıflarıdır, somut gerçekleşmeler ve kök sınıfı önceliklidir.
+
+Zincir içinde uyum yeniden hesaplanır
+“Yol-lar-ımız”da ilk ek kalın, ardından gelen iyelik düz ünlülüdür. “Yol-umuz” yuvarlaktır. “Göl-ler-imiz” ile “göl-ümüz” aynı ayrımı ön sırada gösterir. “Gel-iyor-du”da geçmiş ekini şimdiki zamanın sonundaki o yönlendirir. -yor, -ken ve birçok -ki içindeki sabit ünlüleri uyum tablosu değiştirirse yanlış yazım çıkar. “Dünkü”, “bugünkü” gibi sınırlı -kü biçimlerine izin tablosu gerekir. Bazı alıntılar son yazılı ünlüsünden beklenenden farklı ek alır. Saat-te, rol-ü ve yön anlamındaki sol-u örneklerini özgül taban/söyleyiş bilgisi çözer. Yeni bir alıntıda iki okuma varsa güveni düşür.
+
+Ünsüz uyumu ile taban değişkesi iki ayrı olay
+Sert ünsüzler f, s, t, k, ç, ş, h, p. D değişkeni sınıf-ta, köy-de, ağaç-tan ve oda-dan örneklerinde görülür. C değişkeni için balık-çı ile demir-ci karşılaştırılabilir. Bu seçim ekin başını etkiler. Kitab-ım, ağac-ı, kanad-ı, çocuğ-u örneklerinde değişen ses kökün sonundadır. “Reng-i” ve “çeleng-i” g ile yazılabilir. “Hukuk-u”, “saç-ı”, “süt-ü” korunur, tek heceli “dib-i” değişebilir. Hece sayısı ancak tahmin özelliğidir. Aynı olay ek sonunda da görülür. Gelecek ekindeki k, “yazacağım” sözcüğünde ğ olarak görünür. Adlaştırıcı -DIk da “bildiğim” sözcüğünde -diğ biçimini alır. İyelik ve kişi etiketleri yüzeyi paylaşsa da sözleşme yumuşayan ğ’yi önceki parçaya verir.
+
+Ünlü düşmesi, daralma, türeme ve ikizleşme
+“Burun” için burn-um ve burun-da. “Ağız” için ağz-ı ve ağız-lar. Kök parçasını yüzeyde “burun” diye işaretleyemezsin. “Hak” için hakk-ım, “ret” için redd-i. Haklar ve retler karşı koşullardır. “Küçücük” ve “azıcık” gibi dar ailelerde taban üzerindeki değişimi ayrıca sakla. Sözcükteki her çift ünsüz ikizleşme değildir. “Madde” gibi girişte bulunan çift ünsüzü kökün içinden silme.
+
+-yor önünde proje şu yüzey politikasını seçer. “Bekliyor” bekli · yor, kanonik taban bekle. “Bakıyor” bak · ıyor. “Bakmıyor” bak · m · ıyor. Son örnekte olumsuzluk için m yüzeyi seçilir, dar ünlü şimdiki zaman parçasına verilir. Dilbilgisel başka açıklamalar aynı yüzeyi bak · mı · yor diye bölebilir. Aynı sınavda bu iki açıklamayı sessizce karıştırma. De- ve ye- için diyor, diyen, deyip, yiyor, yiyen, yiyip ayrı sınanır. Daralmayı bütün y başlangıçlarına yayma. Ölçünlü “bekleyen” ve günlük “bekliyen” ham katmanda farklıdır.
+
+Bağlantı sesinin sahibi
+Araba + yı, araba + sı, araba + nın, iki + şer. Bu pakette bağlantı sesi sağdaki somut parçadadır. Ev + i + nde üçüncü kişi iyeliği ve bulunma, ev + in + de ikinci kişi iyeliği ve bulunmadır. İki yol aynı “evinde” yazımını verir. “Arabasıyla”da INS biçimi yla’dır. “Onlar”, “bunda”, “şundan” gibi zamir ailesinde bu politika o + nlar, bu + nda, şu + ndan aralıklarını verir. “Su” için su + yu hem ACC hem belirli bağlamda P3SG olabilir. Su + yum, su + yun, su + yla da tabloda aynı tabanı kullanır. Her ünlü çarpışmasına aynı harfi ekleyen bir kural kurulamaz.
+
+Kaynaşma ve yüzeyde bulunmayan bilgi
+“Bana” ban · a, kanonik ben. “Sana” san · a, kanonik sen. Bunlar özel DAT yollarıdır. Ben-de ve sen-den aynı değişime uğramaz. “Evdeydi” ev · de · ydi ve “evde idi” iki yazım birimine sahiptir. Sıfır kopula, yalın durum, örtük özne/kişi ve olumsuz geniş zamanın sıfır biçimi çözümün özelliklerine eklenebilir. Boş karakter aralıkları bir dil modelinin çıkış sözlüğüne hiçbir zaman görünür parça olarak girmez. Birden çok işlev tek yüzeye kaynaşırsa örneğin emir-kişi sonluğuna bir yüzey, çözümde birden çok özellik verilir.
+
+Kesme ve okuma
+“Ankara’ya”da Ankara, ’ ve ya üç ayrı yüzey parçasıdır. “Türkçenin” için proje Türkçe + nin sözlük seçeneğini ve Türk + çe + nin türetim zincirini tutabilir. Kurum adlarının yazımı ve türemiş özel adlar farklı davranır. “TBMM’ye” son harf adının ünlüsüne, “TÜBİTAK’ta” kısaltmanın sözcük gibi okunuşuna bağlıdır. Özel adın yazısı ile telaffuzu aynı şekilde çekilmek zorunda değildir. Rakamlar için önce sanal okuma tanığı hesaplanır, gerçek kesme ve ek aralıkları ham yazıda kalır. Saat, ondalık sayı, sıra numarası ve sürüm numarasına ayrı yorum verilir. Okunuş belirsizse gözlenen ek aday elemek için kullanılabilir, yüzey onarılmaz.
+
+Hizalama hesabı, elle doğrulanabilir iki örnek
+Hedef sözcüğün başı 0, son sınır hariçtir. “kitabımdan” on kod noktasıdır. kitab [0,5), ım [5,7), dan [7,10). UTF-8 bayt aralıkları [0,5), [5,8), [8,11). Kanonik kitap bu ilk aralığın üstündeki etikettir. Yazıda b vardır.
+“gözlüğüm” sekiz kod noktasıdır. göz [0,3), lüğ [3,6), üm [6,8). UTF-8 aralıkları [0,4), [4,9), [9,12). İlk gövde göz, türetilmiş sözlükbirim gözlük, son ek P1SG. Sözcüğü cümleye taşırken bu yerel aralıklara cümlenin ilgili başlangıç konumları eklenir. Bayt ile kod noktası başlangıcı ayrı hesaplanır.
+
+Alışılmadık girdide karar
+Aramada NFC ve Türkçe küçük harf görünümü kullanılabilir. Asıl yüzey, boşluk ve karakter dizisini saklar. U+006F ve U+0308 dizisi aramada ö’ye denk gelebilir, fakat ters işlem özgün iki kod noktasını verir. U+0049 ve U+0130 Türkçe küçük harfe dönüşümde farklı sonuçlanır. Düzeltme işaretini silmek “hâlâ/hala” ve “kâr/kar” ayrımına zarar verir. Grafem içinde biçimbirim sınırı çıkarmama hedefi ile nadir karakteri birkaç bayt tokenıyla taşıma zorunluluğu iki farklı katmanda denetlenir. Aynı girdinin NFC ve ayrışık yazımları benzer analiz verebilirken ikisinin de özgün yazısı geri gelmelidir.
+
+Başvuru. K02, K04, K05 ve K08. Sınır tahsisi ve Ø politikası bu projeye aittir. Somut karşılaştırmalar veri/kok_degiskeleri.txt ile veri/yazim_ve_sinir_vakalari.txt içindedir.

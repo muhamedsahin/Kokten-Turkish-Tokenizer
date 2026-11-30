@@ -1,0 +1,31 @@
+[package]
+name = "kokten"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+keywords = ["turkish", "tokenizer", "morphology", "nlp", "gpu"]
+categories = ["text-processing"]
+
+[features]
+default = ["gpu"]
+# GPU yolu yalnızca çalışma zamanında NVIDIA sürücüsünü (nvcuda) yükler.
+# Derleme için CUDA araç takımı gerekmez.
+gpu = ["dep:libloading"]
+
+[dependencies]
+rayon.workspace = true
+rustc-hash.workspace = true
+smallvec.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+unicode-segmentation.workspace = true
+libloading = { workspace = true, optional = true }
+
+[dev-dependencies]
+
+[[bench]]
+name = "throughput"
+harness = false

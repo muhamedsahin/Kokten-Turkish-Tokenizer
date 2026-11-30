@@ -1,0 +1,32 @@
+aile	sozlukbirim	ana_taban	ek_id	taban_turu	son_tur	anlam_ve_sinir
+göz	gözlük	göz	NESS	ad	ad	Görme aracı. Yerleşmiş anlamı sözlükte tut.
+göz	gözlükçü	gözlük	AGENT_CI	ad	ad	Gözlük yapan veya satan kişi.
+göz	gözlükçülük	gözlükçü	NESS	ad	ad	Meslek ve uğraş.
+göz	gözlüklü	gözlük	WITH_LI	ad	sıfat	Gözlük taşıyan.
+göz	gözlüksüz	gözlük	WITHOUT	ad	sıfat	Gözlük taşımayan.
+göz	gözle	göz	VERB_LA	ad	fiil	Gözlem eylemi. Göz ile anlamındaki gözle eşsesli.
+tuz	tuzlu	tuz	WITH_LI	ad	sıfat	Tuz içeren, mecaz anlam mümkün.
+tuz	tuzsuz	tuz	WITHOUT	ad	sıfat	Tuz içermeyen.
+tuz	tuzsuzluk	tuzsuz	NESS	sıfat	ad	Tuz eksikliği durumu.
+tuz	tuzluk	tuz	NESS	ad	ad	Tuz koyulan araç.
+tuz	tuzla	tuz	VERB_LA	ad	fiil	Bir şeye tuz ekleme.
+iş	işçi	iş	AGENT_CI	ad	ad	Çalışan kişi.
+iş	işçilik	işçi	NESS	ad	ad	İşçinin emeği veya işin niteliği.
+iş	işsiz	iş	WITHOUT	ad	sıfat	İşi olmayan.
+iş	işsizlik	işsiz	NESS	sıfat	ad	İşsiz olma durumu.
+iş	işle	iş	VERB_LA	ad	fiil	Fiil tabanı. Vasıta hâliyle yüzey çakışır.
+su	sulu	su	WITH_LI	ad	sıfat	Su içeren.
+su	susuz	su	WITHOUT	ad	sıfat	Su içermeyen veya suya ihtiyaç duyan.
+su	susuzluk	susuz	NESS	sıfat	ad	Durum adı.
+su	sula	su	VERB_LA	ad	fiil	Su verme eylemi.
+balık	balıkçı	balık	AGENT_CI	ad	ad	Balıkla uğraşan kişi.
+balık	balıkçılık	balıkçı	NESS	ad	ad	Uğraş ve sektör.
+süt	sütçü	süt	AGENT_CI	ad	ad	Süt satan kişi.
+süt	sütçülük	sütçü	NESS	ad	ad	Meslek.
+net	netleş	net	BECOME	sıfat	fiil	Duruma geçiş.
+net	netleştir	netleş	CAUS	fiil	fiil	Geçişe neden olma.
+gül	gülüş	gül	VN_IS	fiil	ad	Gülme biçimi. Çiçek adı gül ayrı ailedir.
+yüz	yüzücü	yüz	NOUN_ICI	fiil	ad	Yüzme eylemi. Yüz sayısı ve yüz organı ayrı aile.
+seç	seçim	seç	NOUN_IM	fiil	ad	Seçme eylemi veya seçim etkinliği.
+seç	seçici	seç	NOUN_ICI	fiil	sıfat	Seçme eğilimi.
+kır	kırık	kır	NOUN_IK	fiil	sıfat	Kırılma sonucu. Kır alan adı ayrı kök.

@@ -1,0 +1,37 @@
+id	giris_durumu	gecis_ve_kosul	cikis_durumu	olumlu_tanik	rakip_veya_engel	beklenen_karar
+G01	AD	PL	AD_ÇOKLUK	göl+ler	göl+ler+ler	Aynı ad çekim turunda ikinci sayı kapalı.
+G02	AD_ÇOKLUK	P1PL	AD_İYELİK	göl+ler+imiz	göl+ümüz+ler	Aynı ad grubunda iyelikten sonra isim çoğulu açma. Yüklem kişisi başka yol.
+G03	AD_İYELİK	ABL	AD_DURUM	göl+ler+imiz+den	göl+ler+den+imiz	Aynı grubun standart dizilişi.
+G04	AD_P3SG	LOC	AD_DURUM	oda+sı+nda	oda+sı+da	Bu P3SG yolunda n zorunlu.
+G05	AD_P1SG	LOC	AD_DURUM	oda+m+da	oda+m+nda	P1SG yoluna P3 bağlantısı sızmasın.
+G06	AD_DURUM_LOC	REL_KI	ADLAŞABİLİR	oda+da+ki	oda+dan+ki	Bu bulunma yolu ayrılma durumuna genellenmez.
+G07	AD_DURUM_GEN	REL_KI	ADLAŞABİLİR	ben+im+ki	ben+im+ki+ki	İyelik zamiri ve ardından izinli ad çekimi.
+G08	ADLAŞABİLİR	PL ardından ABL	AD_DURUM	masa+da+ki+ler+den	iki ad çekim turunu tek tur sayma	Türetim sınırında çekim yeniden açılır.
+G09	AD_DURUM_LOC	COP_PAST ardından AGR1PL_B	BİTMİŞ	ev+de+ydi+k	ev+de+di+k	Ünlülü yüzeyden sonra bu aile y ister.
+G10	FİİL	CAUS ardından PASS	FİİL	yaz+dır+ıl+dı	yaz+ıl+dır+dı	Rakip sıra farklı anlam ve kullanım ister, otomatik eşdeğer sayılmaz.
+G11	FİİL	PASS veya REFL	FİİL	yıka+n+dı	iki etiket aynı yüzeyi verebilir	Olası okumalar bağlama gider.
+G12	FİİL	INABIL ardından NEG	OLUMSUZ	gel+e+me+di	gel+e+di	Yetersizlik dalı olumsuzlukla tamamlanır.
+G13	FİİL	NEG ardından ABLE ve AOR	YÜKLEM	ol+ma+yabil+ir	ol+a+ma+z	Birincisi olmayış ihtimalini, ikincisi olmanın olanaksızlığını ifade edebilir. Sıra anlam taşır.
+G14	OLUMSUZ	AOR_NEG ve AGR1PL_A	BİTMİŞ	yaz+ma+yız	yaz+ma+z+yız	Standart birinci çoğulda z görünmez.
+G15	OLUMSUZ	AOR_NEG ve AGR2SG_A	BİTMİŞ	yaz+ma+z+sın	yaz+ma+sın	İkinci biçim emir olabilir, yalnız hedef geniş zaman yolu elenir.
+G16	FİİL	PAST ve AGR1PL_B	BİTMİŞ	kal+dı+k	kal+dı+yız	Bu geçmiş dizisi B tipi kişi ister.
+G17	FİİL	PROG ve AGR2PL_A	BİTMİŞ	gel+iyor+sunuz	gel+iyor+nuz	Soru parçacığına taşınan kişiyi ayrıca dene.
+G18	ZAMANLI_YÜKLEM	COP_PAST ve AGR1SG_B	BİTMİŞ	bil+ir+di+m	bil+ir+di+yim	Birleşik çekimde kişi son ek-fiilin dizisine göre seçilir.
+G19	DİLEK_ŞART	AGR2PL_B	BİTMİŞ	gel+se+niz	gel+se+siniz	Kişi dizisi kip ile eşleşir.
+G20	FİİL	NMLZ_DIK ve P1SG ve ACC	AD_DURUM	bil+diğ+im+i	bil+dik+im+i	Ek sonundaki k ünlü önünde yumuşar.
+G21	FİİL	VN_MA ve P2SG ve DAT	AD_DURUM	gel+me+n+e	gel+me+n+ye	İyelikten sonraki ünsüz y gerektirmez.
+G22	FİİL	CV_IP	BELİRTEÇ	gör+üp	gör+üp+sünüz	Bu ulaçtan doğrudan çekimli kişi çıkışı verme.
+G23	AD	AGENT_CI ve NESS	AD	balık+çı+lık	ters sıranın aynı anlamı verdiği varsayımı	Türetim katmanlarına ayrı anlam ve tür ver.
+G24	SIFAT	BECOME ve CAUS ve PAST	YÜKLEM	net+leş+tir+di	net+leş+dir+di	ş sonrası t ve üretken çatı.
+G25	FİİL	FUT ve AGR1SG_A	BİTMİŞ	yaz+acağ+ım	yaz+acak+ım	Yumuşama ek üzerinde.
+G26	YÜKLEM	Q ayrı, ardından kişi	BİTMİŞ	gel+iyor mu+sun	gel+iyor+mu+sun	İki sözcük aralığı ve ortak soru ilişkisi.
+G27	YÜKLEM	Kişi sonra bağımsız Q	BİTMİŞ	gel+di+n mi	geçmişte kişi hep soru üzerine gider	Kişinin yeri önceki çekime bağlı.
+G28	AD	COP_PAST ayrı	YÜKLEM	ev+de idi	ev+de+ydi	İki yazım aynı ilişkiyi gösterebilir, ayrı ham biçimlerini sakla.
+G29	ZAMAN_ADI	REL_KI sözlüksel	SIFAT	dün+kü	her ad + kü	Fosilleşmiş veya sınırlı alternatif için izinli taban.
+G30	ÖZEL_AD	Yapım ardından çekim	AD_ÇOKLUK	Ankara+lı+lar	Ankara’lılar	Standart yazım yolunda kesme yok. Gözlenen varyant yine korunur.
+G31	SAYI	ORD ve LOC	AD_DURUM	iki+nci+de	iki+inci+de	Ünlü sonlu tabanda ek başı düşer.
+G32	FİİL	IMP2PL	BİTMİŞ	bekle+yin	bekle+in	Ünlülü tabanda y gerekir.
+G33	AD	P3SG ardından INS	AD_DURUM	araba+sı+yla	araba+sı+nla	P3 bağlantı n’si her durum ekine taşınmaz.
+G34	FİİL	Kişi çokluğu önce/sonra ek-fiil	BİTMİŞ	gel+iyor+lar+dı	gel+iyor+du+lar	İki sıra da mümkündür. Tek sıra filtresi yanlış olur.
+G35	SÖZLÜK_BİRLEŞİK	Yeni iyelik	AD_İYELİK	zeytinyağ+ım	zeytinyağı+m	Birleşik işareti üçüncü tekil gibi sabitlenmez.
+G36	AD	PL veya P3PL	AD_İYELİK	ev+leri	ev+ler+i	Onların evi/evleri ile onun evleri gibi okumaları bağlama gönder.

@@ -1,0 +1,35 @@
+[workspace]
+resolver = "2"
+members = ["crates/kokten", "crates/kokten-cli", "crates/kokten-py"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://example.invalid/kokten"
+description = "Kökten: Türkçe için kök ve ek farkındalıklı, kayıpsız, GPU destekli tokenizer"
+
+[workspace.dependencies]
+rayon = "1.12"
+rustc-hash = "2.1"
+smallvec = { version = "1.16", features = ["union", "const_generics"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+unicode-segmentation = "1.13"
+libloading = "0.9"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+debug = false
+incremental = false
+
+[profile.bench]
+inherits = "release"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3

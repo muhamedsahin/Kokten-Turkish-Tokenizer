@@ -1,0 +1,42 @@
+KÖKÜ HANGİ DÜZEYDE ARAYACAĞIZ?
+
+Bir sözcüğün dört ayrı cevabı olabilir
+“Gözlükçülerimizden” için yüzeyde göz · lük · çü · ler · imiz · den bulunur. En küçük eşzamanlı taban göz, ilk türemiş gövde gözlük, ikinci gövde ve çekimden arındırılmış sözlükbirim gözlükçüdür. Çekimin sonunda söz hâlâ addır. Bu örnekte gözlük bir nesnedir, gözlükçü bir kişiyi belirtir. Her türetim bir ara gövde ve yeni bir anlam ilişkisi açar. Bu nedenle analiz kaydında başlangıç tabanı, türetim zinciri, son sözlükbirim ve en sonda çekim özellikleri ayrı alanlardır. Kullanıcı “kök” istediğinde göz, “lemması” istediğinde seçilen sözlük politikasına göre gözlükçü döner. Yüzey aralıkları her iki sorguda aynıdır.
+
+Fiillerin sözlük gösterimi ile eklenme tabanı ayrılır. Görmek bir sözlük başlığı, gör- üretim tabanıdır. Makas sözcüğünü “mak” içerdiği için bölmek yanlış olur. “Yazma” ise “yazma eser”, “yazma işi” ve “buraya yazma” kullanımlarında sırasıyla kalıplaşmış niteleyici, eylem adı ve olumsuz emir adayı açabilir. Bir parçayı biçimbirim olarak kabul etmek için anlam ilişkisini, tür değişimini ve başka tabanlarda benzer kullanımı birlikte incele. Harf benzerliği ancak aday üretir.
+
+Sözlük kararlarının dördü
+1. Üretken ayrışma. “Tuzsuzluk” için tuz → tuzsuz → tuzsuzluk. “Tuzsuzlukta” bulunma durumunu son gövde alır. Yeni bir ad için de -sIz denenebilir. Eklerin birbirinden bağımsız anlam katkısı vardır.
+2. Sözlükselleşme. “Dolmuş geldi” cümlesinde taşıt adı bütün sözlükbirimdir. “Depo dolmuş” cümlesinde dol- ve öğrenilen geçmiş/sonuç okuması öne çıkar. “Yazar” meslek adı bu başlangıç paketinde bütün alınır. İç türetim alternatifini saklamak mümkün. Politika değişirse önceki altın veriler sürüm ister.
+3. Eşseslilik. “Yüz” sayı, insan yüzü veya yüz- fiili olabilir. “Yüze kadar saydı”, “yüze krem sürdü” ve “kıyıya yüz” üç farklı girişe dayanır. İlk ikisi aynı yazılı bölümlemeyi verebilir. Sadece sınır doğruluğuyla sınıf hatası yakalanamaz.
+4. Günümüzde opak taban. Bir sözcüğün köken bilgisi tarihsel çözümleme alanında tutulabilir. Üretim sözlüğünde örneğin “kelebek” sonundaki ek benzerliğiyle bölünmez. “Elektrik” gibi alıntılar da Türkçe çekime taban olabilir, köken dili ile çekim dili ayrı özelliklerdir.
+
+Ad çekimi
+Üretken omurga taban → çokluk → iyelik → durum. “Çantalarınızdan” çanta + lar + ınız + dan. Çoğul çantalara, ikinci çoğul iyelik sahiplerine, ayrılma durumu öbeğin cümledeki ilişkisine aittir. “Çantalarınızdaydı” örneğinde durumdan sonra ek-fiil açılır. Yalın durum, tekillik ve üçüncü kişi gibi örtük özellikler sıfır uzunluklu yüzey tokenları üretmez. Pek çok gerçek kullanımda bu konumlar boş geçilir.
+
+Tamlayan eki tamlayanı, iyelik eki tamlananı işaretler. “Senin evin” ve “evin çatısı” ifadelerindeki evin aynı harflerden oluşur, ilkinde P2SG, ikincisinde GEN taşır. “Onun kedileri” kedi + ler + i, “onların kedisi” kedi + si de olabilir. Üçüncü çoğul sahipteki -lArI ve adın çoğuluyla iyeliğin birlikteliği yüzeyi çakıştırabilir. Bir kişinin birden çok varlığa sahip olması ile birden çok kişinin bir varlığa sahip olması iki ayrı özelliktir. Sahip sayısı, sahip olunanın dilbilgisel sayısı ve dünyaya ilişkin sayı çıkarımı ayrı tutulur.
+
+İlgi eki yeni bir çekim alanı açar. “Evimizdekilerden” ev + imiz + de + ki + ler + den. İlk ad grubu bulunma durumuna ulaşır. -ki ile nitelenebilen/adlaşabilen bir taban elde edilir. İkinci çoğul ve ikinci durum bu yeni tabana gelir. “Benimki” için kaynak tamlayan, “dünkü” için zaman tabanıdır. “Dedi ki”deki bağımsız bağlaç ile “belki” gibi kalıplaşmış biçimler ayrı tutulur. G06–G08 ve G29 bu ayrımı denetler.
+
+Fiil çekimi, çatı ve kapsam
+Örnek bir yol fiil → çatı → yeterlik veya olumsuzluk → zaman/görünüş/kip → kişi. Bazı yollar ek-fiille uzar. “Yazdırıldık” yaz + dır + ıl + dı + k. Ettirgenlik eylemin kime yaptırıldığını, edilgenlik söz konusu eylemin hangi katılımcısının öne çıktığını değiştirir. “Yıkandı” için yıka + n bir dönüşlü veya edilgen okumaya gidebilir. Dönüşlü/edilgen için aynı yüzey kullanıldığında cümlenin öznesi ve varsa açık eyleyici delildir. “Görüşmek” gibi sözlüksel anlam kazanmış bir eylem için işteş okumasına ek olarak sözlük girdisi korunabilir. Çatı her fiile aynı ekle veya sınırsız sayıda eklenemez.
+
+“Yapmayabilir” yap + ma + yabil + ir, “yapamaz” yap + a + ma + z. İlki yapmama olasılığını, ikincisi yapabilme gücünün yokluğunu anlatabilir. Ekleri sırasız bir özellik kümesine çevirmek bu farkı kaybettirir. “Gelmeyebilirdim” gel + me + yebil + ir + di + m bu katmanları geçmişe taşır. Morfolojik yeterlik işareti tek başına cümledeki epistemik anlamı belirlemez.
+
+Kişi ailesi önceki kipten gelir. “Geldim/geldik” ile “gelirim/geliriz” farklı dizilerdir. Olumsuz geniş zamanda gel-me-z-sin, gel-me-m, gel-me-yiz görülür. İlk kişilerde görünür z aramak yanlış. Emirde gel-Ø, gel-in, gel-sin, gel-sinler gibi ayrı kişi/kip birleşmeleri vardır. Bazı dilbilgisi geleneklerinde birinci kişi istek biçimleri emir paradigmasına da alınır. Bu pakette “bakalım” istek olarak kaydedilir. Birleşik çekimde çoğulun yeri değişebilir. “Geliyorlardı” ve “geliyordular” biçimlerinin kullanım sıklıkları ayrı raporlanır.
+
+Fiilimsiler cümle içinde ne yapar?
+“Yüzmek” eylem adı, “yüzen çocuk” sıfat-fiil, “yüzerek döndü” zarf-fiildir. “Beklediğimi biliyor” biçiminde bekle + diğ + im + i görülür. Fiil tabanı, adlaştırma, yan cümle öznesini işaretleyen birinci tekil iyelik ve ana cümledeki belirtme durumu bir sözcükte buluşur. “Geldik”te gel + di + k ile aynı son harfler başka bir dizidir. “Gelecek gün” ile “yarın gelecek”, “açacak” alet adı ile “açacak kişi” arasında da hem etiket hem sözdizimi kararı gerekir. Sıklık sözlüğü bu görevi tek başına üstlenemez.
+
+Zarf-fiiller zaman, tarz, ardışıklık ve koşula yakın ilişkiler kurar. “Gidip döndü”de aynı özne ve bağlama, “çocuk uyuyunca çıktık”ta farklı özneler mümkündür. “Uğramadan döndü” için -mAdAn bu sürümde bütün ulaçtır. “Koşmadan söz etti” için koş + ma + dan başka bir yol açar. “Bakarken” bak + ar + ken, “evdeyken” ev + de + yken. Aynı sonluk farklı türde tabanlara eklenir. -DIğIndA gibi diziler, parçaları ve özne bağları gösterilebildiği yerde ayrı işlevlerle saklanır. Uzun görünen her diziyi tek ek yapmak iyelik ayrımını siler.
+
+Yapım ve üretkenlik
+Addan ad veya sıfat için -CI, -lIk, -lI, -sIz, addan fiil için -lA, -lAn, -lAş, fiilden ad/sıfat için -(y)IcI, -(I)m, -GI, fiilden fiil için işteşlik ve ettirgenlik gibi aileler izlenir. “Trenle geldim”de -le araç bildirir. “Çorbayı tuzla”da -la, tuz adından bir fiil türetir. Türetme aynı tür içinde de gerçekleşir. Ek ailesine giriş türü, çıkış türü, üretkenlik derecesi, katı kısıt, tipik fakat istisnalı eğilim ve örnek tanık ayrı yazılır. Bir sözcükte geçmişten kalmış bir ekin bulunması o eki bütün yeni sözcüklere açmaz.
+
+Öbekler, vurgu ve kaynaşma
+“Çocuk kitabı”, “zeytinyağı”, “telefon etmek”, “hissetmek” aynı boşluk düzenini paylaşmaz. Ad tamlamasında bileşik işareti iyelikle etkileşir. “Zeytinyağım” ve “zeytinyağını” birlikte incelenmeli. Pekiştirmede “masmavi”nin tabanı sağdadır. “Masmavi”ye karşı “masraf”ın başındaki mas hecesi bir pekiştirme değildir. “Ev bark”, “yavaş yavaş”, “kitap mitap” için kelime aralıklarının üzerinde öbek bağı kurulur. Salt son ek modeli bu olayları kapsayamaz. Türkçe yazı vurguyu düzenli biçimde göstermez. Vurguya veya söyleyişe dayanan bir ayrımı yazılı cümle çözemiyorsa alternatifler korunur.
+
+Sonraki genişleme
+İlk yayımın hedefi çağdaş Türkiye Türkçesi. Ağızlar, tarihî metin, Osmanlı Türkçesi çevriyazısı ve diğer Türk dilleri ayrı dil/dönem etiketi ister. “Geliyom”, “gelicem” gibi yaygın yazımlara ölçünlü karşılık adayı verilir. Bunların düzenli bir ağız özelliği mi, bireysel söyleyiş mi, yazım kısaltması mı olduğu kanıtsız atanmaz. Her yeni aileye gerçek bağlam, üretim örneği, benzer görünümlü olumsuz kontrol ve bir sözlük kaynağı eklenir.
+
+Başvuru. Kaynak rehberindeki K01, K02, K03, K04, K05 ve K07. Yerel örnekler öğretim ve etiketleme tasarımı içindir.

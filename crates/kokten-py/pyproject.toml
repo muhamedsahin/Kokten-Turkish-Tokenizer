@@ -1,0 +1,30 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "kokten"
+version = "0.1.0"
+description = "Kökten: Türkçe için kök ve ek farkındalıklı, kayıpsız, GPU destekli tokenizer (Rust çekirdek)"
+readme = "../../README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+keywords = ["turkish", "tokenizer", "morphology", "nlp", "llm", "gpu"]
+classifiers = [
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: 3",
+    "Natural Language :: Turkish",
+    "Topic :: Text Processing :: Linguistic",
+    "License :: OSI Approved :: Apache Software License",
+]
+dependencies = []
+
+[project.optional-dependencies]
+numpy = ["numpy>=1.21"]
+hf = ["transformers>=4.30"]
+test = ["pytest>=7", "numpy>=1.21"]
+
+[tool.maturin]
+python-source = "python"
+module-name = "kokten._kokten"
+features = ["pyo3/extension-module"]

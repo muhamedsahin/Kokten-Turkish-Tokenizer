@@ -1,0 +1,30 @@
+TÜRKÇE KÖK VE EK TABANLI TOKENIZER
+Araştırma, veri ve geliştirme planı · 30 Kasım 2026
+
+“Evlerimizden” sözcüğünde ev nesneyi, ler onun çokluğunu, imiz birinci çoğul iyeliği, den ayrılma durumunu taşır. Hedef, bu dört birimi tanımak, her birinin yazıdaki yerini göstermek ve token dizisini çözdüğümüzde kullanıcının metnini noktasına kadar geri verebilmektir. Basit örnekten sonra asıl sınav “Ece geldiğinde” ile “sen geldiğinde” ayrımıdır. Yazı aynı kalırken iyelik ve durum arasındaki sınır yer değiştirir.
+
+Bu klasörde ne hazır?
+• Açık lisanslı 47.202 sözlük kaydı. Her satır özgün dosyasına ve satırına bağlıdır.
+• Genel ad, sıfat ve fiil araması için 24.459 farklı yazımlı taban dizini. Türetilmiş gövdeler ve eşsesliler içerir.
+• 114 ek, parçacık ve ilişkili dilbilgisel işlev kaydı. 83 somut yüzey gerçekleşmesi, 57 koşullu taban kaydı ve 31 türetim ilişkisi.
+• 26 ad ve 20 fiilin çizelgelerinde 572 çekim hedefi. Aynı yazımı veren farklı işlevler özellikle korunmuştur.
+• 62 bağlamlı çözüm, 36 ek geçişi ve karşı örnek, 36 yazım/Unicode vakası. Yapısal kontrolleri yapılmış, uzman incelemesine açık özgün başlangıç verisidir.
+• Kayıpsız token kimliği tasarımı, bağımsız sınav ve rakip karşılaştırma protokolü, aşamalı iş planı. Uygulama kodu veya eğitilmiş model içermez.
+
+Okuma sırası
+01_kaynaklar_ve_okuma_rehberi.txt — İnternette hangi kaynakta nereye bakılacağı, hangisinden veri alındığı ve hangi soruyu cevapladığı.
+02_kok_govde_ve_ek_dilbilgisi.txt — Kök/gövde/sözlükbirim ayrımı, ad ve fiil çekimi, çatı, fiilimsi, türetim, birleşikler ve ek sırası.
+03_ses_uyumu_ve_yuzey_hizalama.txt — Eklerin ses seçimi, düzensiz gövdeler, bağlantı sesleri ve karakter/bayt aralıkları.
+04_tokenizer_tasarimi_ve_ornek_cikti.txt — Bir cümlenin ham metinden alternatif çözümlere, oradan model tokenlarına ve tekrar metne gidişi.
+05_veri_uretimi_ve_etiketleme.txt — Uzmanların nasıl etiketleyeceği, doğal verinin nasıl alınacağı ve eğitim ile kör sınavın nasıl kurulacağı.
+06_basari_olcumu_ve_deneyler.txt — Kök, ek, sınır, kayıpsızlık, model kalitesi ve gerçek işlem maliyeti için karşılaştırmalı deney.
+07_yol_haritasi_ve_yayin_kararlari.txt — Hazırlıktan bağımsız karşılaştırmaya kadar aşamalar, bağımlılıklar ve her aşamanın teslim ölçütü.
+08_veri_sozlugu.txt — Tabloların alanları, gösterim, sayılar ve veri kalitesi.
+
+Üç dosyayla hemen incele
+Kök araması için veri/kok_ve_taban_dizini.txt içinde “kitap” satırını bul. Son sütun seni kaynakta noun_nn.tsv dosyasının 9174. satırına götürür. veri/sozvarligi.txt aynı adresin ses bilgisini de içerir.
+Ek araması için veri/ek_envanteri.txt içinde ACC ve P3SG satırlarını karşılaştır. veri/ek_yuzeyleri.txt içinde her iki işleve de ait yu biçimi görülebilir.
+Bağlam araması için veri/baglamli_cozumler.txt içinde B30 ve B31'i karşılaştır. “Suyu yavaş dök”te suyu belirtili nesne, “Çeşmenin suyu kesildi”de üçüncü tekil iyelikli öznedir. Aynı sınırların doğru bulunması bu işlev farkını çözmeye yetmez.
+
+Kapsam kararı
+İlk hedef çağdaş Türkiye Türkçesidir. Ölçünlü yazıya ek olarak günlük yazım, teknik dil, özel ad ve dil karışımı için ayrı değerlendirme dilimleri planlanmıştır. Tarihsel köken ve günümüzde üretken türetim ayrı açıklamalardır. Pilotun bir sözcüğü kapsaması da o sözcüğün her kullanımının insan tarafından doğrulandığı anlamına gelmez. Lisans ve sabit sürüm kaynak/aktarim_kaydi.txt içinde, henüz toplanacak bağımsız veri ve öneri niteliğindeki hedefler 05–07 dosyalarındadır.

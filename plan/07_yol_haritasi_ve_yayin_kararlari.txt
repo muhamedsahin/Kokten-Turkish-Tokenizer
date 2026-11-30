@@ -1,0 +1,36 @@
+UYGULAMA BAŞLADIĞINDA İZLENECEK SIRA
+
+Takvim varsayımı
+Aşağıdaki takvim bir biçimbilim uzmanı, bir NLP mühendisi, bağımsız ikinci etiketçi ve gerektiğinde hakem erişimi varsayar. Haftalar bağımlılık ve iş büyüklüğü tahminidir. Bugünkü teslimat araştırma, veri ve tasarımdır. Eğitim veya yazılım geliştirmesi başlatılmadı.
+
+Aşama 0 / Dil ve temsil sözleşmesi / ilk hafta
+Dil uzmanı 02 ve 03'teki örnekleri gözden geçirir. Ekip 04'teki ham metin, aralık, sıfır biçimbirim, tek/çok analiz, model sözlüğü ve üretici bağlam kararlarını dondurur. Sürüm dosyasına “bağlantı sağa”, “daralma politikası”, “opak meslek adları” gibi kararlar işlenir. Elle gözden geçirilecek ilk tur B01–B18 ve Y01–Y20'dir. Bir örnek için iki okuyucu farklı çekirdek sınırlar seçiyorsa anlaşmazlık kaydedilir. Çıkış ölçütü her iki okuyucunun aynı alanları doldurabildiği bir etiketleme formu ve karara bağlanan ilk uyuşmazlık listesidir.
+
+Aşama 1 / Söz varlığı ve gramer çekirdeği / 2.–3. haftalar
+Önce kaynak sözlüğü ve özetleri dondurulur. Kök diziniyle hızlı tarama, ayrıntılı kaynakta tür ve düzensizlik doğrulaması yapılır. İlk üretim kapsamına ad çekimi ile fiillerde olumlu/olumsuz zaman ve kişi girer. Ardından gövde değişkeleri, ek-fiil ve soru eklenir. Önerilen teslim 26 ad ve 20 fiil paradigmasındaki hedefleri açıklayan gramer tanımıdır. Bir biçim için en az bir doğru yol, karşı örnek için ilgili yanlış yolun gerekçeli reddi aranır. Her eklenecek kural en az bir doğru tanık, yan etkiyi yakalayan bir yakın komşu ve kategori sorumlusu alır. Örneğin renk ve park aynı kural değişikliğinde birlikte sınanır.
+
+Aşama 2 / Bağlam ve uzman verisi / 2.–5. haftalar
+Doğal metin izinleri ile çift etiketleme pilotu, gramer geliştirmesiyle birlikte yürüyebilir. Önce 50 ortak örnek üzerinden yönerge kalibre edilir, sonra 1.200 hedef planı uygulanır. Geliştiriciye gösterilen örnek kimlikleri ve kör test adayları ayrı tutulur. Hareket noktası 62 özgün bağlamdır. Bunların aynısını kör testte kullanmak puanı yükseltir ama yeni kanıt üretmez. Teslim iki bağımsız etiket, hakem kararı, uyuşma tablosu, belirsiz kalanlar ve sürümden etkilenen kayıtların listesidir.
+
+Aşama 3 / Türetim, yan cümleler ve aday sıralama / 4.–7. haftalar
+Ad çekimi ve fiil çekimi hazır olunca türetim sınırları, -ki ile yeniden çekim, çatı, fiilimsi, birleşik zaman, ad soylu yüklem ve kalıplaşmış birleşikler eklenir. Doğru çözümün aday kümesinde olup olmadığı ölçülür. İlk sıraya ulaşmayan fakat listede bulunan doğru adaylar bağlam eğitim örneğine dönüşür. Çıkış ölçütü sıralama öncesi ve sonrası kör olmayan geliştirme sonuçlarının tüm ana dilbilgisel aileler için raporlanmasıdır. Hatalar kök girişi, ses kuralı, geçiş, sıralama veya etiketleme politikasına atanabilmelidir.
+
+Aşama 4 / Kayıpsız model sözlüğü ve gerçek dünya metni / 6.–8. haftalar
+Çözümleyicinin aralıkları üzerine 04'teki kimlik sözleşmesi kurulur. Türkçe karakter, özel ad, URL, kesme, sayılar, karışık dilli metin ve bayt geri dönüşü denenir. Kabul için örnekleri sözcük bazında birleştirmek yetmez, bütün belge ham baytları ile eşleşmelidir. Aynı belgeleri farklı paket boyutlarında akıtınca sonuçlar seçilen akış sözleşmesini karşılamalıdır. Fark varsa önce aralık hatası mı yoksa sıralayıcının sağ bağlama bağımlılığı mı ayırt edilir. Sözlük ile çözücü sürüm uyuşmazlığında açık hata gerekir, eski modelin kimliklerine yeni yüzey atanamaz.
+
+Aşama 5 / Karşılaştırma ve hata bütçesi / 8.–10. haftalar
+Aynı belge bölümlerinde BPE, Unigram, karakter/bayt, biçimbilim çözümleyicileri ve erişilebilir Türkçe morfoloji odaklı rakipler denenir. Süre veya bütçe yetersizse önce geri dönüş, kör morfoloji, bağlam ve performans kıyasını tamamla. Dil modeli eğitimini ayrıca “ölçülmedi” olarak göster. Güven aralıkları, maliyet ve alanlara göre başarısızlık 06'daki koşullarla birlikte sunulur. Kör testin hatalarıyla yapılan düzeltmeler bir sonraki sürümün geliştirme verisi olur, yeni iyileşme için yeni kör örnek gerekir.
+
+Aşama 6 / Sürümleme ve karar
+İlk sürümde önce dilbilgisel doğrulukla uyumlu kayıpsız çekirdek yayımlanır. Girdi, çıktı, veri kaynakları, sözlük kimlikleri ve geri dönüş testlerinin özetleri birlikte verilir. Sözlüğe giriş eklemek, analiz sırasını değiştirmek ve model kimliğinin yüzeyini değiştirmek farklı etki taşır. Kodlayıcı sürümü değişse de eski kimlik dizilerinin eski çözücüyle nasıl açılacağı belgelenir. Geri alma bir önceki veri+sözlük+politika üçlüsüne dönme anlamına gelir. Bir parçanın tek başına eski sürüme döndürülmesi kök kimliklerini ve analiz sırasını bozabilir.
+
+Karar örnekleri
+• Bilinen tabanlı sözcükler analiz edilemiyorsa yeni kök toplamadan önce yanlış engellenen kural geçişlerini incele.
+• Aday kapsaması yüksek, tam çözüm düşükse daha fazla ek eklemeden önce bağlam ve öncelikleri incele.
+• Sınır F1 artıp bayt başına bit kötüleşiyorsa model sözlüğü içindeki nadir kök parçalanmasına, dizi uzunluğuna ve kıyasın eşit kaynak kullanıp kullanmadığına bak.
+• Uzun sözcükte aday sayısı patlıyorsa aynı alt yolu paylaşan adayları birleştir. Budamanın kaç doğru çözümü elediğini ölç. Türkçenin dilbilgisel sınırı varmış gibi sabit ek sayısı ilan etme.
+• Yazım düzeltmesi iyileşmişken ham dönüş bozuluyorsa normalizasyonun yüzeye sızdığı ilk aşamayı bul.
+• Bir ek ailesi seyrek olduğu için sonuç belirsizse adı ve örnek sayısını raporla, ilgili dilime yeni tanık topla. Genel ortalama bu eksikliği gizlememeli.
+
+Yayın paketi için asgari kanıt
+Veri manifestosu, sözlük kimlikleri ve sürümleri, yönerge, lisans/atıf, kör test özeti, yinelenebilir deney düzeni, hata dilimleri ve kaynak maliyeti. Üstünlük iddiası yalnızca kanıtlanan görev ve kıyas kümesi için yazılır. Dilbilgisel kapsam genişledikçe aynı karşıt örneklerin sonucu ve geriye uyumluluk yeniden kontrol edilir.

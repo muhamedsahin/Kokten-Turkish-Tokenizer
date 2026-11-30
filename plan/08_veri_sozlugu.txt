@@ -1,0 +1,38 @@
+VERİ DOSYALARINI OKUMA KILAVUZU
+
+Bütün tablolar .txt uzantılı UTF-8 düz metindir. Sütun ayırıcı bir gerçek sekmedir. Çift tırnak sözlükte veri karakteri olabilir. Okuyucu satırı yalnız sekmeden bölmeli, CSV tırnak kaçışına göre yorumlamamalıdır. sozvarligi ve kok_ve_taban_dizini dosyalarında ilk satır # ile başlayan kaynak/değişiklik bildirimidir. Ardından sütun adları gelir. Diğer veri tablolarında ilk satır sütun adlarıdır. + işareti yerel örneklerde yüzey sınırı gösterir. Kaynağın features alanında ise kaynak gösteriminin parçasıdır. Yerel örnekteki “—” görünür ekin veya tabanın o alanda bulunmadığını belirtir.
+
+veri/sozvarligi.txt — geniş kaynak tablosu
+47.202 kaynak satırı ve birebir Unicode karakter karşılaştırmasında root alanında 46.055 farklı yazım vardır. Aynı yazılan iki sözlük girdisi farklı tür, ses sınıfı veya anlam özelliği taşıyabilir. Kaynak dosya gruplarında 39.163 ad (özel adlar ve kısaltmalar dahil), 4.799 sıfat, 1.343 fiil girişi ve öteki türler yer alır. noun_nnp.tsv tek başına 19.789 satırdır. Bu dağılım Türkçenin kullanım sıklığını ölçmez.
+
+kaynak_dosya ve kaynak_satir sabit sürümdeki özgün konumu verir. Satır sayımı 1’den başlar. tag kaynağın ayrıntılı türüdür. root kaynağın sözlük tabanı, morphophonemics ses değişimi gösterimi, features ek dilbilgisel kısıtlar, is_compound kaynakta işaretli birleşik bilgisidir. “~” tek başına bu alanda olağandışı ek belirtim yapılmadığını gösterir, sözcüğün içinde geçerse aynı anlam verilmemeli. Örneğin noun_nn.tsv:9174 kaydında root=kitap, morphophonemics=kitap~. Bu işaret ünlü önündeki değişkeyle ilgilidir. noun_nn.tsv:18613 kaydında root=zeytinyağı, morphophonemics=zeytinyağ, is_compound=TRUE. Kaynak sözdizimini çevirmeden önce K04'ün etiketleme kılavuzuna bak. Kaynak tag içindeki genel sınıfı almak için gelişigüzel tireyle bölmek kayba yol açabilir.
+
+veri/kok_ve_taban_dizini.txt — hızlı arama
+Genel ad kaynağı noun_nn, iki adj tablosu ve verb_vb grubunun tamamı seçilmiştir. Toplam 24.847 kaynak kaydı tam yazımı aynı olanlar birleştirilince Türkçe sıralı 24.459 taban satırı verir. Sütunlar taban, aday türler ve dosya:satır biçiminde kaynak bağlarıdır. Aday türler yalnız seçilen kapsamı gösterir. Örneğin “yüz” için ad ve fiil burada görülebilir, sayı girdisi tam tabloda aranır. Sıfat ve fiil gövdeleri arasında üretken veya kalıplaşmış türev bulunabilir. Her satırı bölünemez veya tarihsel kök sayma. Bir girişi araştırmaya buradan başla, kaynak kanıtı ve özel sınıfları geniş tablodan oku.
+
+veri/ek_envanteri.txt — 114 işlev kaydı
+Her satır ek_id, aile, giriş ve çıkış türü, soyut biçim şeması, örnek sözcük, o sözcüğün yüzey parçaları ve kısıt notunu içerir. Çekim/yapım eklerinin yanı sıra soru, odak, bağımsız bağlaç, olumsuz yüklem öğesi ve sıfır emir gibi ilişkili işlevler de vardır. Sayı, envanterin tanımladığı işlevleri gösterir. Şema ilgili görevdeki yaygın biçimleri verir. Bütün kelime ve bütün istisnalar için tek başına üretim kuralı değildir. Örnek sözcük birden çok ek taşıyabilir, ek_id satırın öğretmek istediği işlevdir. Varyantların paylaştığı kimliklere örnek olarak dört -mI yazımı Q, sekiz geçmiş yazımı PAST ailesindedir.
+
+veri/ek_yuzeyleri.txt — 83 gerçekleşme
+Seçili eklerin ses ve taban koşuluna göre yüzeyleri gerçek biçimler üzerinde gösterilir. Örneğin “ten” ABL işlevine, “ta” LOC işlevine, “çü” AGENT_CI işlevine bağlanır. taban_ornegi yazıdaki gerçekleşmiş tabandır, bekli girdisinin kanonik karşılığı bekle’dir. Soru parçacığı için önceki sözcük ayrı yazıldığı için taban alanı “—” değerindedir. Tablo kapsamındaki dört uyum sınıfının hepsini birlikte görmek için PAST, ACC ve AGENT_CI satırlarına bak.
+
+veri/kok_degiskeleri.txt — 57 koşullu kayıt
+lemma, tür, yüzey tabanı, koşul, olumlu tanık, denetim ve tahsis kararı vardır. Aynı lemma birden çok koşulda görülebilir. Denetim sütunu kimi zaman değişmeyen çekimi, kimi zaman anlamı belirleyen kısa öbeği verir. Her tanıkta taban değişmez, bazı satırlar özellikle yumuşamayan kökleri veya uyum istisnasını gösterir. Araçta kullanılacak tamamlanmış bir istisna sözlüğüne dönüşmesi için uzman denetimi ve kurala bağlama gerekir.
+
+veri/turetim_aileleri.txt — 31 ilişki
+Örnek ailenin adı, sözlükbirim, doğrudan ana taban, ek işlevi, taban ve son tür, anlam açıklaması. “Gözlükçülük” kaydının doğrudan üstü gözlükçü, onun üstü gözlüktür. Aile anahtarı “göz”dür. Aile dışı sınav üretirken aynı ağacın dallarını beraber tut. Aile adı ile aynı yazılan eşsesli bir fiil, sırf harfleri aynı diye bu ilişkiye dahil olmaz.
+
+veri/ad_paradigmalari.txt ve veri/fiil_paradigmalari.txt — 572 hedef hücre
+26 ad × 12 hücre = 312. Çokluk, beş iyelik kişisi ve altı durum işlevi. Üçüncü çoğul iyelik, anlam belirsizliği nedeniyle örnekli ek envanterinde ayrıca ele alınır. 20 fiil × 13 hücre = 260. Geniş zaman ve olumsuz kişileri, şimdiki zaman ve olumsuzu, geçmiş, öğrenilen geçmiş, gelecek, gereklilik, şart ve iki ulaç. Hücreler belirlenen çözüm yolunun beklenen yüzeyidir. “Evin”in iki hücrede bulunması çok anlamlılığa tanıktır, çift kayıt hatası sayılmaz. Çizelgeler özgün, kontrollü örneklerdir. Hücre sayısı eşsiz yazım sayısı değildir.
+
+veri/baglamli_cozumler.txt — 62 bağlamlı hedef
+Her cümle özgün örnektir. Hedef sütunundaki sözcük büyük/küçük harfi dahil cümlede geçer. lemma alanı bu pilot dosyada seçilen başlangıç sözlük tabanıdır. Türemiş son sözlükbirimin ayrıca tutulacağı geniş şema 05'te tanımlıdır. Yüzey parçaları birleşince hedefin özgün yazımı elde edilir. gorunen_islevler kökün sağındaki görevleri sırasıyla verir. Parçacık/bağlaç bizzat taşıyıcı ise Q, ADD_DE, CONJ_KI gibi görev ilk parçaya aittir. Örtük kişi ve sıfır genel zaman yüzey bölümüne yazılmaz. Okuma, cümlede tercih edilen yorumdur. Tartışmalı örnek hakem değerlendirmesine açıktır. Bunlar eğitim ve yönerge geliştirmeye açıktır, bağımsız kör test değillerdir.
+
+veri/gecis_ve_karsi_ornekler.txt — 36 yapısal kontrol
+Giriş durumu, geçiş koşulu, çıkış durumu, olumlu tanık, rakip/engel ve beklenen karar vardır. Bazı karşı sütunları tamamen geçerli başka okuma veya ikinci doğru sıra içerir. “Ret” her zaman belirtilen geçiş ve hedef anlam içindir. Ham kelimeye yasaklı etiketi verilemez. Örneğin G34 kişi çokluğunun yer değiştirmesini olumlu çift olarak sunar.
+
+veri/yazim_ve_sinir_vakalari.txt — 36 özgün yazım ve dayanıklılık örneği
+Girdi, hedef katman, beklenen davranış ve yanlış karar bulunur. Y20’deki o + birleşen iki nokta gerçek ayrışık karakter dizisidir. Y35'te üç gerçek boşluk bulunur. Dosyayı ofis yazılımında açıp normalleştirerek yeniden kaydetmek tam da sınamak istediğimiz özelliği kaybettirebilir. Aralıklar ham girdiden hesaplanır.
+
+kaynak/sozluk_manifestosu.txt ve kaynak/Apache-2.0.txt
+Manifestodaki 63 özet ve satır sayısı özgün kaynak dosyalarına aittir. Birleşik Türkçe tablo farklı bayt yapısına sahiptir. Birleşik dosyanın doğrulama bilgisi kaynak/aktarim_kaydi.txt içindedir. Yerel örnek tablolara bağımsız dil uzmanı tarafından ikinci etiket henüz eklenmedi. Yapısal tutarlılık denetimi bu incelemenin yerini tutmaz.
